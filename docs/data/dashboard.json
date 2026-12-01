@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-11-29T19:21:17.122742+00:00",
-  "last_success": "2026-11-29T19:21:17.122755+00:00",
+  "last_attempt": "2026-12-01T00:07:53.404547+00:00",
+  "last_success": "2026-12-01T00:07:53.404561+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 8
+      "articles": 7
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 18
+      "articles": 21
     }
   ],
   "events": [
@@ -5206,6 +5206,83 @@
       "source": "Noticias oficiales — Fuerzas Militares",
       "published_raw": "Fri, 27 Nov 2026 14:41:42 GMT",
       "detected_at": "2026-11-28T18:58:43.060371+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "346204d8cb5391da29f8",
+      "title": "Capturado en Cereté por receptación y recuperada motocicleta reportada como hurtada",
+      "url": "https://www.policia.gov.co/noticia/capturado-en-cerete-por-receptacion-recuperada-motocicleta-reportada-como-hurtada",
+      "source": "Policía Nacional",
+      "published_raw": "Sat, 28 Nov 2026 23:52:10 +0000",
+      "detected_at": "2026-12-01T00:07:34.078401+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "ad89e4b286803881b022",
+      "title": "Capturado en Risaralda hombre que transportaba 28.000 detonadores en un vehículo de carga",
+      "url": "https://www.policia.gov.co/noticia/capturado-en-risaralda-hombre-que-transportaba-28000-detonadores-en-un-vehiculo-carga",
+      "source": "Policía Nacional",
+      "published_raw": "Sat, 28 Nov 2026 22:50:32 +0000",
+      "detected_at": "2026-12-01T00:07:34.078546+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "8f5bb2ce365848cd9a63",
+      "title": "Policía Nacional adelanta jornadas de rescate y esterilización de perros y gatos en Leticia",
+      "url": "https://www.policia.gov.co/noticia/policia-nacional-adelanta-jornadas-rescate-esterilizacion-perros-gatos-en-leticia",
+      "source": "Policía Nacional",
+      "published_raw": "Sat, 28 Nov 2026 21:58:57 +0000",
+      "detected_at": "2026-12-01T00:07:34.078673+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "ac85adab7118de40204b",
+      "title": "Capturado hombre de 21 años con arma de fuego en el barrio La Samaria, en Montería",
+      "url": "https://www.policia.gov.co/noticia/capturado-hombre-21-anos-con-arma-fuego-en-barrio-samaria-en-monteria",
+      "source": "Policía Nacional",
+      "published_raw": "Sat, 28 Nov 2026 21:22:12 +0000",
+      "detected_at": "2026-12-01T00:07:34.079060+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "c2e4041d07488775e837",
+      "title": "Una muerte en desarrollo de operaciones militares, dos menores recuperados y un capturado en combate contra el ELN en Hato Corozal, Casanare - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTVZMLTI1b0VWTDY5RW9BZ1AtYzA2N2VSX3BYT1l0VEJ4RVI3R2JiQ3RMWXVpc0JiX0NKSW1yTW5OY29BZGxrLWNnNzdlZ0RjaHhibGlEMkdFaFp6OVJfUXdoUHBhclVXTlhGcFF3WUFJcldFLUk1eEFET29rbV90N01hV092NWFHX2dJRk9xNVJVQWV3VExaV3BMeDVxMkNiaFFZUnY1eXY3NG5fY0F2cGh2RDBLbzBvQ3Ryb1FhWWhwN1FaM25GTW80cmh5dk1SNmtSR2JfdTZ2cWZDRnB3Yl9RNmlKOEZSVHgyN3FLb0dwMDlVUjZoTVNR?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 30 Nov 2026 22:04:03 GMT",
+      "detected_at": "2026-12-01T00:07:33.635056+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "9d98c3576f904893d178",
+      "title": "Policía Nacional hace efectiva la extradición de tres ciudadanos requeridos por Estados Unidos - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMTNvSEtGRlBHT0ZMY0Y2N29Rallja2FKS1U1V1J1RlNSZnpkcTdjYkZ6dElPT1FMTVhYdXcwRVp2aWFzelh5c2g0R2pUN2JyX0ZPTDUzR0JIUy1mR1AyUklybll4b1lWZFQtS3NzZVlOcVdyRUUtREF0alBqSmx1ZkI3OWloeC1veXJtY2tnaUduTEp3blB4V2JISU1RUlFBZVdJRTM5Z05KWnJrTndIYnhtVDVpMVQ1N1dEc1RoRVk?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 26 Nov 2026 21:20:00 GMT",
+      "detected_at": "2026-12-01T00:07:33.919866+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "4333ae116f023f8f58de",
+      "title": "Policía Nacional rescata a personas secuestradas en almacén de cadena en Cartagena - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT2w5Uy1naUF3TUg0TzBTTUY5SlVBek1ZOUFkQmNRZHh4eFZGczBSNVFtRjFXNjZUbFhCT2xCQTBHSzJ2RUplc1N3ZUMzekpwRm9WSFU5ZGxHTEdqN1dXNExQZ09oOFdfeE5MSHd2cnNZdTdIT1FPNzZaTDB4dEJQR1BMLURnTWZaTWV4VS1nYVZvbzU2MjRNV0pWREo4eDBYVEhzYzZORFliZG5pd0VkQjhB?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 26 Nov 2026 16:24:15 GMT",
+      "detected_at": "2026-12-01T00:07:33.920313+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
