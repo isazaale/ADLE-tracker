@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-01T00:07:53.404547+00:00",
-  "last_success": "2026-12-01T00:07:53.404561+00:00",
+  "last_attempt": "2026-12-02T09:05:20.141344+00:00",
+  "last_success": "2026-12-02T09:05:20.141358+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 7
+      "articles": 5
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 21
+      "articles": 13
     }
   ],
   "events": [
@@ -5283,6 +5283,44 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Thu, 26 Nov 2026 16:24:15 GMT",
       "detected_at": "2026-12-01T00:07:33.920313+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "eb8bbcad4407db5dc3f0",
+      "title": "Ofensiva de Gaula Militares deja 140 personas capturadas por extorsión, secuestro y delitos conexos - Comando General de las Fuerzas Militares de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11ajlFWHd1aUFwNlhHN0hyN3Y3M3FyVTFIeGNYaW1YY2VfUEhYZ3M4eVhQOXMtWk9xTkZXMG9SVHAzeGhxWXVKcGc1Q1JLZ296LUNOcTdJRllYT1hxREtSdjFvdjdFZVI0TDRKQnE4OFl6LXNZ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 30 Nov 2026 23:47:30 GMT",
+      "detected_at": "2026-12-02T09:05:00.376601+00:00",
+      "suggested_metrics": [
+        {
+          "metric": "capturas",
+          "quantity": 140
+        }
+      ],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "cabc18b83bc622fe1d36",
+      "title": "Capturadas dos personas y aprehendido un adolescente por porte ilegal de armas y tráfico de estupefacientes en Florida, Valle - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHhNSmtCZzlzaTJNVUtidWwtQzY0U2hhM3pWUmRrWVZYWnFxYk9Ec3NuaDhUY1J6aHd5R0hFb3ZZVXU3eC1ONEoyWE1ReVB2RC1jenhwNVZnUVpoaUFlNllRcHJETUV2VWJRLTM4NFgyeDd6c0htQ1JTVVV2RUxQdlRvZ2ZDUEk5Mlp2V3VHemVlNER1cUU2M0VHZVJFb1BoZEFLMlNzN0otNnZVTExvSFF2VmlybEU?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 30 Nov 2026 20:33:29 GMT",
+      "detected_at": "2026-12-02T09:05:00.593472+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "a5dfc056b1ae76e1b62b",
+      "title": "Policía Nacional logró el rescate de una persona que permanecía privada de la libertad desde hacía más de dos meses - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVhFT0FXN3FWRk1WdlFYQk1ZOFNMdEdEWkxUNEtmNGFrTTBOWl9HSnFBaTAtVjZObm1sRU52cjEzZ2hWaHlBOHBzSGNXZlZmWU5NNEJ1SVQ4Y3BwRU5kd3VfMDFjZHktdlRLUm5lZmZ2MnNKMk9tR21lM3JkZlZGTHJEcVZTVFdUenlBZThMOW5aOFJEcGZNWWtPMW9ySm0tck1xTG9sOEZyS25OTTZRbjJRWmFRRGZvNUNtc0JJRm1keUU?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 26 Nov 2026 14:36:12 GMT",
+      "detected_at": "2026-12-02T09:05:00.593545+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
