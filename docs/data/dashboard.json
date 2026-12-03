@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-02T09:05:20.141344+00:00",
-  "last_success": "2026-12-02T09:05:20.141358+00:00",
+  "last_attempt": "2026-12-03T13:32:58.502492+00:00",
+  "last_success": "2026-12-03T13:32:58.502505+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -14,8 +14,9 @@
     {
       "name": "Policía Nacional",
       "url": "https://www.policia.gov.co/rss.xml",
-      "status": "ok",
-      "articles": 10
+      "status": "error",
+      "articles": 0,
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "name": "Noticias oficiales — Presidencia",
@@ -26,14 +27,15 @@
     {
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
-      "status": "ok",
-      "articles": 5
+      "status": "error",
+      "articles": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 13
+      "articles": 43
     }
   ],
   "events": [
@@ -5321,6 +5323,182 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Thu, 26 Nov 2026 14:36:12 GMT",
       "detected_at": "2026-12-02T09:05:00.593545+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "3b72b4e87e8b0c570c00",
+      "title": "Policía Nacional capturó a dos hombres por hurto y recuperó $326.000 en Calarcá - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQXpoVXRNYjlxWmxLZ0R3eFphS01NVEhOVHVrd1kxVEFPdFpSR2JjSzZtMGk1eHd2LVU2ZWdybFl6ZlUwZFhrRUt3MFlQTFJ2aG90eE1ONDdlampfZzJ3RzMyTy1NNjBESWpVbUNOcGVRYXV5R2ptSVZCelNnTF9iaExWWG1oM3B2MVZBRXl0U01mNlFMRll6dnhndFFWVnBXSVpzbl9YdllwWEpz?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Wed, 02 Dec 2026 14:47:58 GMT",
+      "detected_at": "2026-12-03T13:32:38.923359+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "4470e8b50ed283fa01fb",
+      "title": "Policía Nacional incautó más de $124 millones en moneda falsificada y capturó a dos personas en Cundinamarca - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkxyRjF0Vk9Cak1LY1pTdkkxWjZIdWdQc0lLM3RNdktRbFpJdnozUGowZ05vOHh6a3B2RThZZVFCa3FuaW45U1JkdWlCX2dVS0t3MGZsZVI5bkF1aFQxNWhFd0Y2SDBzUkQ1Vlg0QzlkTkFDMXZYaVFsVEhzNlU1aXV6RjVPdmRDQVpKeFlrdXRmN0k4dS0zMWN4WGR1NU04aTJDc1pyVXV0MmhDbXJGdWFVNjkyM2pXclJUU0FpMA?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sat, 28 Nov 2026 15:00:00 GMT",
+      "detected_at": "2026-12-03T13:32:38.923448+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "1120c16de96f34ff5d9e",
+      "title": "Capturada mujer que transportaba cerca de 25 kilogramos de cocaína impregnados en prendas de vestir en el aeropuerto Alfonso Bonilla Aragón - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXZkRXotZlZtS2xLWHliaHdFcmVqQldHRjh5aGVWaktfbjVlUzI5VTU4V210V1J3YnM0T3RWaE9nckZ2MmpJOXFQb25LTjg2aWYzT09YWkpELW56Y2s2N1NZNGlxWkJsSTd5OVZSNkxucmFrWG5sTGoxNHZrbFhkNnF6dVNCbmhoMDl0U25reTJsZ1FaSjMtckF0S2RqMjlnUFhJX2w2WW5zcFVySGplUExuWk1zRmlBX3Jka1lrX0E1Zjg?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 30 Nov 2026 20:37:21 GMT",
+      "detected_at": "2026-12-03T13:32:38.924073+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6cf394743f83808e4721",
+      "title": "Policía Nacional incauta 497 kilogramos de marihuana en zona rural de San Carlos, Córdoba - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbTB5NXNlbGh6Z3BFck52WTM4N2xldFB3T012N2FidW83dUh0RzBtck95d1o1cXZMRjRYVWRQSGRHQ1VzV0tLemJXQkhXODFmdU00alFfWXNtZWV6cDBjUGNDT1hwM1FjcU5MWnVyb3BWQTB2RW9XTG56QkZJVmJiYnk3bnJ2Vm84RndIemtfbUNLaEp5NHctbnNhdi10ejE0Ym9jaml4cGJzcWFqd3FhNnF0dXBlN0hY?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 26 Nov 2026 21:44:27 GMT",
+      "detected_at": "2026-12-03T13:32:38.924173+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "41f1d310b5033108221e",
+      "title": "Policía Nacional captura a un hombre por receptación y recupera motocicleta hurtada en Cereté - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYUsyNDFhbVZKalplYjVET3cwdDd2WF9qZ3JBa21pbXVHcUpzTXI0bUhueFhUZnlnTG1BMVVFM2dQRmM1cGNXNzNEZ0JqaFRrWVF2aEhvaFdvMU4tbFhGLTluRFZBSW9GVmNkbWpUWFR6eG5HYXBibS1nQXo3Z0VscnhnMHBmSkx2bElMZDd2djFkUmZsWUxWVGdHdlY1b19HN0Yxb08zRkFzOEM2akdoQ0EtTDRsWEZRVXhtNkRGN3hvdw?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sun, 29 Nov 2026 23:04:30 GMT",
+      "detected_at": "2026-12-03T13:32:38.924332+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "d2a434347e230bf89d7b",
+      "title": "Policía Nacional captura en flagrancia a un hombre por tráfico de estupefacientes en Montería - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWm1QQlU5M0pDTHotbXFGR3JkRmRaMllmVGthOFI2WU9ncVZXZ3F0ek04SHpucnZnd0lmRHJ0VTdYLXFOUEJqS3BlNkRNZU5OYWtodFVsaHJKZGJxY1RXUUhNRnJyNWNoclBGRVk3QnBJdGwtWnRiVy1RMXpUWmhuQ19YV3BHWFMyQUZHR24wMVp1SGh1NWlKOTlJUzRHQkxmZGxYNzhZS1VRODRycGtRSjh2SkZaN3FIMFoxUjVwSWQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 26 Nov 2026 21:50:17 GMT",
+      "detected_at": "2026-12-03T13:32:38.924382+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "1d36df2bc4dee6e51d86",
+      "title": "Policía Nacional capturó a un hombre e incautó 130 gramos de base de coca en Armenia - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNazlPTWRKa0dpQ2tBdUZWbmRoZHFqRnVOS05mNGNpNmJHanJKRFhHSDVFOGVhOGRiUzR5Vzd3cVRKSmJjZGUweFpGY29RWTBfMGpZSWNWNWlIeGczN3RXYzZxYVZzNG14NGM3NFo0ZnpjWFVUb21EUVB5N1dxeWZFU3hsc3J1NVZSbVEwallJVElsYm9QVDdpbVU0azRvek9NbWlwSXdmZ2Vvb0JRNU5RaQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Tue, 01 Dec 2026 13:19:15 GMT",
+      "detected_at": "2026-12-03T13:32:38.924427+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "2dd287d3074b2fba07eb",
+      "title": "Policía Nacional recuperó en Montería motocicleta hurtada en Sincelejo y capturó a un hombre por receptación - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlBDSTZ0b0FSSGszZHJub3FpZXBtVFEwWnZZOGkyWTZZUXdpWExMcE5EaEpSYVVoUElQMVowTko4NjJUdjl6WmtMSS1qQWZtdGxxZU9FSjZaQ3VDMEkyR2NpWEJ6VUFHVzNDbjRRUXdZOF9iNGtmaHdOZkc1VEJiN1BEdjlwYkxwNDJCd2I3LXpJUnBrUm9KUVpVM3RITnY2d2J2VWxpSGlvZ0pXdnFfSXpvdVh6RzA3bXZPcEhaVnE?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Tue, 01 Dec 2026 23:15:38 GMT",
+      "detected_at": "2026-12-03T13:32:38.924478+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "499faf1e7f48a50e3196",
+      "title": "Capturado en flagrancia un hombre por receptación y recuperada una motocicleta en Calima El Darién - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEJULWZXY285djAzMlVwdXozemNPNFNLQ2kteGY1cmc5cXp1YTF3MzRkNjA2YXhmbmM3M1VkNXNhcUxMWlUwNzY1UC15Y1VNVkNaeFJTaVlGeTFrajhRWUxiVWl4MHM2UjhvRnFncWNBRVlQbFhmT0FxLTlTdE5uZmo3clVBeHN6T2Q1bTA0bUxORkZvdVQ1aW1yTTQ1QXZFUXM5X1haOVJHSzllN0FKWTd5Wk1PMUdOMVhzTDFn?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 30 Nov 2026 20:39:08 GMT",
+      "detected_at": "2026-12-03T13:32:38.924730+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "01fee18c0d2f7c905c06",
+      "title": "Policía Nacional capturó a un hombre por hurto y recuperó 30 latas de atún - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRXJ5Y1J1Q0kxbkNrMFNFcE4xOFkyMGk0N1BRSVEtcHphS0ppQTR5NnRPN1F5dFd0c2tQM0VmMDZSdE9tN2ZtRWJSX1VMZDFSSHV2MHNsc1FfV2dSZEVMRUJnX21OdE9rRkc4Y0d1dHFZVEstakZPclZuVGE5ZEpvUEZMSWh1R0dnOW9oYTQ0LTRIcExoY1ZnQUdVdWh3SF9Dd1RCWA?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Tue, 01 Dec 2026 23:00:36 GMT",
+      "detected_at": "2026-12-03T13:32:38.924813+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "0b2aaeacfac74c1fcaf4",
+      "title": "Capturado hombre con 10 bolsas de presunta base de coca en Montería - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUE1NkFhZGwxWVBmb04tTHlFamFlVGNRaGRhWS1BU19fbUVvUUdRek9mdkU1OVRCVjlkQm8tSEhLVmM0YURsRUFVYjRDWnM3bHVNYmE1b29WTmt4LVpoOWpjdXFuMDNOQ1drQnNEZjcwYTZnRDJ4enpuelhwVm9fbGVCdHVrOWFWZzVuM3NHZWNLUU5PMkQ0bV9jQzk?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 26 Nov 2026 21:12:29 GMT",
+      "detected_at": "2026-12-03T13:32:38.924902+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "d8d289934858c0e49ead",
+      "title": "Capturado en Quibdó por presunta explotación ilícita de yacimiento minero y enriquecimiento ilícito - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWR5eEZ3dGZ1eERqQlBmWlNteDJueWt4Q29JMjBTUlBISGIxa0pVQmp6d2cyUEd3a2hZYXVma29XZUtUX1diS2NRNkx2WlpXV2JRT0tRcnN1SkRiM2dMeHdsVHZ5OUNTdVJDRGhVdGNxTnNxdHdreTB0TkZsMEJPZ3FWRGxjUmVSR0FlZk9GWEkxczl0cTdHX3JpMFJvVndjSFBsWE16YnF2cEZPTFg4eHBRSVh1SExLSmpEM1dB?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Wed, 02 Dec 2026 22:30:04 GMT",
+      "detected_at": "2026-12-03T13:32:38.924949+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6b0cac9b8b9d07096198",
+      "title": "Policía Nacional captura a alias “El Guapo” por tráfico de estupefacientes en Montería - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMXpZVS1lVk5wNFk3dl9mVHJEM0hnbThKZmZaeWhyRFV3YUJwdURFX1JLU2NXOUktMWtsS19LaFB1ck1GbXY3YmswLUlyMExHNmpOMmhENTRFaG16UC0yN0dBOUFqdU9xRVpTaWFuby00R2JQQnc5VGgtOUZ5TkZmYXJWbkd1ZF92TmptV1RTTm4tWXFEbUtkQzhudXZwNFJZcXJmSUVGazdZei14UE5CdA?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sun, 29 Nov 2026 22:55:42 GMT",
+      "detected_at": "2026-12-03T13:32:38.925004+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6156f067accd442a3111",
+      "title": "Policía Nacional incauta marihuana y medicamentos de control especial en Armenia - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTQzakpQX3hPTnpqSF90TXU5Q2lQR2stOWlTemlrUzJmSVVUbzZKenRzVjl2RGRYc0lrRVFFcUtkYjMwOUNuYXYtNzBMNWtjYkRjS0Qtc3F4WThsbTNaS2U2YU5XRzdvNG0zdUNpZEFObXlrb1BzOGJLcGxmWjhicS1FTHdNVEttV0dkT2xFUGVKZzZ3ckRhQWFBNG52ZFg0MTBCcmtlN0NrRWhQVXJZ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 27 Nov 2026 12:41:23 GMT",
+      "detected_at": "2026-12-03T13:32:38.925047+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "7d51c38c07f6cb5e412e",
+      "title": "En Armenia, la Policía Nacional incautó más de 17 kilogramos de marihuana en operativo de control en la terminal de transportes - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTJrQlNMaTlPY29OTmh2N2V6dE1WTXp3dHZTa0FBNXhDMy0yalQ3Rk1Sa3liNkxCNkk1UmJUZnV0cldFMl9CRWhCLU5TMUx3NFZWTlMxLWw1MGRqWF9Wc3lRd2s4T05YNkxNQkhoblJpUWVESWNjdTM1RFBqWUNoZDdoSHNpc25KYlZKSW1RaU1NaDVTQTdBX3VlN3AwcE9GcjNGdUdpaUkySy01X1FfSFE5RU96WFFnUW5wamxmYw?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 30 Nov 2026 15:23:41 GMT",
+      "detected_at": "2026-12-03T13:32:38.925106+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "4eeeff686bdb29b58b73",
+      "title": "Policía Nacional capturó por orden judicial a un hombre por acto sexual violento en Montería - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVGxuWjFpTHVXanRnOVh4V2tVSllwSGsxc3UwS1FWT3ROR0NZd2V3a3RXdDB2UTJWOWRpbVJaemlFU1p6VTVFdXJaeU9KUENGc1hLSVdPUS1qV0lWMzhTODNRajJUc241cFRIMFZ1YXZlajVvWVpUTUs2em9nT3VOQ0x6Y1gwSFVrZVh0QUpJVXhfeUpvZlhQR29uVFN4OW1lN0w5N1lpaXJvWFBmTUthMUZCTi1VUVkyZFNlb2J1dWU4WEU?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Tue, 01 Dec 2026 23:04:39 GMT",
+      "detected_at": "2026-12-03T13:32:38.925152+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
