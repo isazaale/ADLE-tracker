@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-03T13:32:58.502492+00:00",
-  "last_success": "2026-12-03T13:32:58.502505+00:00",
+  "last_attempt": "2026-12-04T19:44:41.529043+00:00",
+  "last_success": "2026-12-04T19:44:41.529056+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -14,9 +14,8 @@
     {
       "name": "Policía Nacional",
       "url": "https://www.policia.gov.co/rss.xml",
-      "status": "error",
-      "articles": 0,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "status": "ok",
+      "articles": 10
     },
     {
       "name": "Noticias oficiales — Presidencia",
@@ -27,15 +26,14 @@
     {
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
-      "status": "error",
-      "articles": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "articles": 73
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 43
+      "articles": 27
     }
   ],
   "events": [
@@ -5499,6 +5497,182 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Tue, 01 Dec 2026 23:04:39 GMT",
       "detected_at": "2026-12-03T13:32:38.925152+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "362ae5691883db4b5249",
+      "title": "El Ejército Nacional y la Policía Nacional logran la captura de tres presuntos colaboradores del GAO Clan del Golfo en Risaralda - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYUJTZHcybkQwQ0E0NldtbEFaSF9QazFLZElSUVN3N1pZN1BUamhPZGhQM3BpZ2ZKdHI3TDRzMEQwOXhPN0FqMmFuNkRYUXVSdDM3cm13NThXZk1TUlhmYW1JVUszZEhCUWlNTkpsMTAwNkRTNmpGb2Vuem0ydlFRdFp4TVNZaG82WnM4T1ZBdFg3UXVINWxQdkRQczlJU0EyTktNakYwTnFLYW8xaFAzWHRWWks2MHVlZzVqVnlXdzAwam1Ka0JfX2JkN1A1UUdGaHZNNTdnWWU5VTNCbXBIVXNfcnNVenNvdnAwNQ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 13:13:07 GMT",
+      "detected_at": "2026-12-04T19:44:21.899282+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6ed24541b8d2505aec00",
+      "title": "Ejército Nacional neutralizó una posible acción terrorista en el norte del Cauca: cuatro capturados y armas de fuego incautadas en la vía Panamericana - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUDctOXQyalpoZWlEbkhibXkwSzhtNHJQSzB2azZTZnlxencxOHB4VlA1dXBXZW45dlRwQ2pKYzVvenFVVVlEM3lRMElsMjN3WVY4Y09zbUxaNktiemhxUVhKZ3FydVBJNmdmbzdtNkw2bFhCZVgwUy1BdTBDRkZPQV9UdFpGcExMUVdYSDBzNV9WUDNTWkxWQVJQV0ZGT1c4c2FfdkRVWkhIZWltcVlOemRLOTF6eDd5eTJlRjh5LXVCanFRNnVIYW5xcDR1V3NXb2Vma19tdFNnbUNnYkNCdGxZSWZ3cXpmUTBqVXlrY19OOFpBVll6Ui1mSkJfS1RnRXhF?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 03 Dec 2026 14:23:26 GMT",
+      "detected_at": "2026-12-04T19:44:21.899524+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "98fb5a63e2effabf4ece",
+      "title": "Golpe a red de apoyo de la Estructura Carlos Patiño: cinco capturados en Rosas, Cauca - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHVWQWs1VFNvOUVkbDVpRTJseVdpVnNvUU1qWFZuOTV2ZmZpWmliMGZBME50Nm1qT2gwVEFJSERaekJmMjFOZ0d5ejljdGNWWG5WU0d5cEpwS0VvRy1Vb2tWU3E3SENvc3lpVTByeUV1eUE0LUZzSGQ1UDNEcjFzZWRGbUtua21HdWNfeUJsWk1CTzd5TmV6YUR0Z1BfZ2xDZHFLcURLYU91RDhIR04zMw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 16:16:03 GMT",
+      "detected_at": "2026-12-04T19:44:21.899602+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "20ea7b763a241f1edabd",
+      "title": "Fuerza Pública captura a dos presuntos integrantes de la Estructura Comandos de Frontera en Nariño - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemcySWYxQkE0SEtNbk5qcUQxMDJvbVVSMWNnS0lYaGZ2STJvZU1qaHlfSGxUYXdiQ3JLaXZGSlhsdTZ3Sk1GRHNRRmdTbW1OOWw3SklsSE1MNVJsYnhscEdhZjJ1cFlpQi14RktjVlByUmxsTlhyX0xOMlJQdFFwWVUtLWhnakpyYmJUQ3NKLWhJRF83OW0tbko1T09vTS1mR2VHTHdsYmxYVmllWldoSzRaNmJnVU4wci1ZaHB0X09MVTR5?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 04 Dec 2026 19:23:42 GMT",
+      "detected_at": "2026-12-04T19:44:21.899736+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "72178d7323be9f9b08cb",
+      "title": "En Cali, el Ejército Nacional capturó a dos presuntos cabecillas del GAO-r Jaime Martínez - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzVReWdYLVVuMER2SC0yYzYxelVaRDhDUEl0blhSZDdMNzktS2YwYWhXWnFQeW1feFV2akVIR3RxMGVZOFlISXI2X2xBWmluS1c4eERITkw3c0hKbW1uUmNEMkNBNEZrY3JrM250QzA4elB2TlR0YUlWRVBPdW9leXdMMVBXWEs5S3VvQko3WjJheDhFQklodzY5X2RfWVJHNGJ0ajdvTWpCYlUtbWlTRmtJekJSLTA?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 16:15:07 GMT",
+      "detected_at": "2026-12-04T19:44:21.899801+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "36ec6c5156222f8ccfe1",
+      "title": "Golpe al secuestro y la extorsión en el sur del Cesar: desarticulado grupo delincuencial al servicio de un GAO-r en Río de Oro - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTXF2S1ljbzhNR2JVZmV2Sm1Cb3RvSHhfdk1idDNua1lRSGtEbGc3T0p6WnFfd19IbnotSVZjRENNS3JJYzdSRC1aWW1nSmtMMUNUblZwUWwxMDVWRlkwTGN2aXI3RFFaaGVydXZYUjNGRk1USFBMbjJvMnFsMHVZXzJmNXVkVGtTRHdidWpVTFFLQWU1OVI3T0RUTW5UdlNDRWZyOFB5YkozNzM0OE5yNVlseHJweWJ0aXZjQzJpM1BrVE1lZmpnMmFoWDFIMTFINWRlcGNwcEN1ZHg4SWo4LTA0V21aTGZP?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 19:48:20 GMT",
+      "detected_at": "2026-12-04T19:44:21.899877+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6bd1b94446732efb8325",
+      "title": "Una muerte en desarrollo de operaciones militares, dos menores recuperados y un capturado en combate contra el ELN en Hato Corozal, Casanare - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY0EyUHprWUk3VUJFdmw4eTZNUWtUbURSV0gta0xnYjkyOEFOWDRFNUZKRU5iVTNsdW02emVlLTBGb2E0OGhMeHVMdlNfWTRtazhXMnFUV0pvcFRKcEdUclc4M01HMnB1QTRBTkxELVJDX3dyTEtpdEc4SFJQbTVfdV9kUG1Qa19VZ19QYXhLNXpQbG1hSkUzczZaMFVCblBJQ2wzcVRBN2ZPS29wajg3MURYVFIyb0cwT1FLNVFHZ1AwRnp6UU5ySjR1UDR1dGhHMThhVExueHBCS0hVZGNnMzhRWDZSdVRRVnNlREVUelpjTVRp?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 30 Nov 2026 22:04:03 GMT",
+      "detected_at": "2026-12-04T19:44:21.900101+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "e52617c6c2d302bee8b1",
+      "title": "Ejército Nacional rescata a dos mujeres víctimas de secuestro extorsivo en Magüí Payán, Nariño - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYUdUakZhZW5TN2dWYy00M2xKWVpuZ3JTNTJnQ3FtZUwtRzdIcnN4YUtUUnNlX2VjUHBfdWZiNDM0MHpGOUh6ZFhpcURURHFWblJUMG1JdTZ2cG42Ti1uMXRxSk5vYTJHMzJyX3Rja2xpcVhPMVJiRVR1TVVQeW01RndRaUROZEU3WGxWdlUwVVQtVXNNU3Y0TXN6YnRBR3BwcDl1cDA4OU9XNHNJZXJKbG1CN0NqeFJ0U0xRVmVn?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 18:13:12 GMT",
+      "detected_at": "2026-12-04T19:44:21.900168+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6c539b2951a8a216a307",
+      "title": "Armada de Colombia incautó más de dos toneladas de cocaína en el Pacífico colombiano - Comando General de las Fuerzas Militares de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2F5NlRPZ2FvbDUtd2F3cTRZMXh4UUxBRVM2RlNlQ3Z6UVVuY0o3dUw4TkxCakdMM1Q2aTl2R1NhdUJabVFPZDhtYjYzSzBLcW40TGFVcjZqbmNzamVncVlrNjR0TFNoRWQtaFJzRjl2SVR6ZVo3ZlBXNnN2ekdWclFwck03MFpoV0FFemY4REp1WmxLTm0yWVdwczBHekFyNGhma29kLTJZSnY2ak9lTmplQzFnYVQ2bGc4Mw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 14:54:01 GMT",
+      "detected_at": "2026-12-04T19:44:21.900460+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "a560e5b28023f5723bec",
+      "title": "Ejército incauta municiones y explosivos en Ipiales - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObm8xaG9BR1RBZ2FkVU1LNjduYlp3REJyd042a3FNb3NnNnh4VTJFb2U4VUEtd3BDLW1GTjJpeVNpekhSUHd0Qk5EUWRlaVQyMEpxcHE1dXJpSnQ2OGYyOUxWei1FeC1QaUNoMEc1MGl1QXN0cUJpbmtzQzlhQ2ZQWjVPekhhQQ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 03 Dec 2026 12:12:32 GMT",
+      "detected_at": "2026-12-04T19:44:21.900918+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "2813c10a949dfbf79208",
+      "title": "Ejército Nacional y organismos de socorro rescatan a menor de edad reportado como desaparecido en Mitú, Vaupés - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQldMa3ljWnhKNEdtQktpZHY3SlNMN0Z5QXpwNEdCdFprYnJfY09nREZ6YnB4SkZXOXlSZjdya21TcnU2ZDZ1Q3RRRE5iTDdIdTRELThtbmt1YVVyeGVIcXk1cDZwV3FSV2pLd3BHZmN6eTJKZnd3U0xmR1BhT0pXajNPdVN4MkxxdFYyWnVyOW0tVXYxWjNhTWEtRnBtMGVZMXIzUmVzOGthRlJiUU8xVzE3clR4cW92LW1faEpIcVBzRjNJenc3TWducnY3TWJISmp3?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 03 Dec 2026 13:15:44 GMT",
+      "detected_at": "2026-12-04T19:44:21.901162+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "5209aed176773482a3b9",
+      "title": "Gaula Militar rescata a un ciudadano víctima de un «falso servicio» en Norte de Santander - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnBSUXlBa2tCbHhYOWxJU0tHUzFUVTZRVjNWaWllOVdnN1dxOUt0X0ZoUFdFSmFkdnVmS0RBYTYzRF8zNjh3TGlaOUdRNVMxcTcyZHZpUU11UEpmRzVkNUFJbms2STdlYUlZU0dXUkprX1pKMmRINElHQnFNQUV0d3hPb1RHRnFWcnA5dmJTTXJxd2M3X01rZW5BV2xDQ1Zsb2FLNUxBeWxkZktSOTM4WQ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 30 Nov 2026 15:58:26 GMT",
+      "detected_at": "2026-12-04T19:44:21.901704+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "f77db1d054c48639d701",
+      "title": "Ejército Nacional logró incautar 10 toneladas de estaño, avaluadas en más de 7000 millones de pesos - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcVVTaTItWG9PVlAzTzg5UFBFUEVCUklyWEQwekEwQUN6Y0JYR05kRlp3RHVHM0hEQ0RyNDdPUFhyTC1BczBGdzZBQ09VZUZQTEJiTlBtZ1BxZ1VwMV9tM2dMcDVId1VqT1h1aWF0RFlrclZBTnZOTEtvY0RuZDFzQm0yNHgxd2hzNF95cUREaVByVXhVMzBGZ0E0Ni1ZQ2FndnJHd1RZVzkyVkxoWExJZXd0TjdJT1pVZlZQUkVBQmFuLW1L?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 14:13:34 GMT",
+      "detected_at": "2026-12-04T19:44:21.902247+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "ad88ea7fc2a04e6ee8fb",
+      "title": "Ejército Nacional desarticula grupo delincuencial conocido como Seven y captura a nueve personas en Cumaral, Meta - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOExuYmJaS2lJeGlnNTBzSFdSRW1peHFVY2t3T3BibGd3VnpWd0xSRzJpYXVEdVhKa1pDamFMUm5jU0xQclBJVENnaXRaVzBaNXRpc08tOEtaX09HV0ltTlJnVGRBbENkVS1wU2pSMXdQcVNkaEFpeXdqTHBINGtETG1SakVWRG5BZGNwamRwZEc1UUFBS19JdHNOS0xTQjZUUzBlU3ZXQ05rcjktSkN3ckh5cmtLRkRNUHdhcmMzZUw0aXlvLWx2VjF0S1FpS0IzREhQS3BFMA?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 23:27:37 GMT",
+      "detected_at": "2026-12-04T19:44:21.902521+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "1f5495289710b9ca4e6d",
+      "title": "Ejército Nacional rescata a dos personas víctimas de secuestro extorsivo bajo la modalidad de falso servicio de transporte, en Villavicencio - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSDZnZlpBdjRwa1QyUmJDSnE0WHRpYXRJWnZ4c082YWlGekU5bmFESmtzckdZZzFHVGljVkZfbkhKU2pxN21vZG5sc3BLSFppcWREUWFWSDZKWU1KQmlWVHF2NW0zVWkwejZvTERlS1BtOVdKWkIwVHppSTNSSm9YLWVJVEFDd0VNVXhwS0VLX1lXaGRfVFhxQmlwd3FMaU41Y2Zmb0NEMF9WNXc4c0t6clNRdXlTbG9WY0FUVWJHbDY2U0cxSnpMZ2s4Q1NIak1SYzlKZzhVNXVETVAyaEh4d29fcWRXZVV0OFZsOGRYaGZ1bGk5MFJxUTdSbw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 04 Dec 2026 14:49:58 GMT",
+      "detected_at": "2026-12-04T19:44:21.902958+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "b015dfec5020cca21a7e",
+      "title": "Capturado alias Yayo, presunto cabecilla de zona del GAO Clan del Golfo, en San Alberto, Cesar - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLTF5aGJQTmFCdTJjd3N4cFdBQ1FWVmE3ZDFMelp0Vmd6TDhGakYtVWt6LVR5bzIzblh4bnZfbTRHU1hxcTJ4Nl94THFhWE9XTXN2ellFbkstMFU1VEYwdmhpMTl0bWcwc0RPczI0SldrM3RVSmpRRzQ5bDV6dVRPSGowcFlhcWgtMnM2WFZ6M19LeVo4MklsRGZQZC0tUHZhMjVQUnFtdW9qUUpnVUpZMVczYVFVQmZtc1FF?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 03 Dec 2026 11:55:45 GMT",
+      "detected_at": "2026-12-04T19:44:21.903086+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
