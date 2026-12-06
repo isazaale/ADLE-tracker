@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-05T19:20:46.756460+00:00",
-  "last_success": "2026-12-05T19:20:46.756473+00:00",
+  "last_attempt": "2026-12-06T19:20:59.951539+00:00",
+  "last_success": "2026-12-06T19:20:59.951553+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 90
+      "articles": 64
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 18
+      "articles": 47
     }
   ],
   "events": [
@@ -5739,6 +5739,116 @@
       "source": "Noticias oficiales — Fuerzas Militares",
       "published_raw": "Mon, 30 Nov 2026 21:20:20 GMT",
       "detected_at": "2026-12-05T19:20:27.105413+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "89793cd279dab5e6ca43",
+      "title": "Policía Nacional incauta tres densímetros nucleares con material radiactivo en Bogotá",
+      "url": "https://www.policia.gov.co/noticia/policia-nacional-incauta-tres-densimetros-nucleares-con-material-radiactivo-en-bogota",
+      "source": "Policía Nacional",
+      "published_raw": "Sat, 05 Dec 2026 21:45:03 +0000",
+      "detected_at": "2026-12-06T19:20:40.607023+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "1f33a5fea90599cc3710",
+      "title": "Ejército Nacional captura a alias Paisa, presunto cabecilla de zona del Clan del Golfo, en Belmira, Antioquia - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS3lINWhyaWdVcU5IXzI3ZmhoR2dEbm8yb3dadXJVbG5XaTJ3dkE4LVN3Yk1aeGVyN1QyY3lBd3Z3WFg0elNXdVVhWV9vRFRFY2c1S2k2VXdnaWhYWDEzTDRoVjJBbUF6elIwd05WTGtIYXlqSndSY2hqUDVmVDFFWG5wTUZ2YzZoZ2hOOERlemRTYVpFVDEwbDdnclJxU1Jwd3YzdWJfOE42UEVCSW1rT1dMb201R21mUVVCcGRTVU5hbUN1QmVHNHV3?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 19:14:55 GMT",
+      "detected_at": "2026-12-06T19:20:40.293871+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "01919a37013c260339e7",
+      "title": "Combates entre el Ejército y el Clan del Golfo dejan dos muertes en desarrollo de operaciones militares, tres capturas y material de guerra incautado en El Bagre, Antioquia - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQT1lKazduSU9qSk1GQ2tNcWozMVl0dUhNYndlTUVyMzQ3VHdLRHlhYmotMTRIb2FKSTluWjdEY1JQWDcxbTF1bjZrUnMyUzFfM2hTVC1vWXhfdTMxN3NFVjRiTTNsY0hVOHhLSmhBbWhXd3o0SUdCemlMbmZVTngyZ2VGN2phaDBMejVwMVpXUm93N0p3b3pLb1c1QnRRSEh4YlBiLW1ZWmxxN0lwdVUzZzNLYTk3cWhpZ1ZGR29ZdEVkdnZaS01LbFFKblhaS3dtQktTY3gwNUtfOTFHVXM3MGhpMVpWeHAxcGFBbVlZSnVzOEdfeS1CM1U0ckI5MVF5VFNfVWlPREV5SUQ3VS1ZVVJvZnRheVpzYXVqV0lDNnpURkJs?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Sun, 06 Dec 2026 13:04:54 GMT",
+      "detected_at": "2026-12-06T19:20:40.294112+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "decced5939d3492decb5",
+      "title": "Ejército incauta municiones y explosivos en Ipiales - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUnFNSThucDMyTGdMaWpyTmY4R0tmSl9JbHVHOXk4aDVIT0ZMd3I1TjlxaktlV0xnWmhVNnR3LUxLeWh0LW9qQXQyaURZOVlpanp2ek1XSms0TERtRmFCWXBpdXFDZDNUN0hBcFd3NmRPVFhxa0JmeFVUb3NHSDBqSA?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 03 Dec 2026 12:12:32 GMT",
+      "detected_at": "2026-12-06T19:20:40.294415+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "a0171ab1dface55d78cd",
+      "title": "La Policía Nacional incautó tres toneladas de cocaína en la guajira y afectó las finanzas del clan del golfo en más de 101 millones de dólares - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaEVRcmZmVmN1MnlWMHMwOWdpMy1PWG9nOWMtUGdobm10ZFQyZ3RhYlNzWC1oMTNwUmZmX2FicXhBSEt1d0t0ai1ZVTNEYXNqLTJIU1lZSVhNUXhidHdGdmQ2SzJLSmFJdEltR0FxV0tQQzNYeEdydFMxTVgyMEpaMkdEYk1oMGxpamRDR2lVTlNZb3RxR0wtb285VHU2VWxXS0Exd0xLNUszZndrMC1CT1dpZ3UxQWh0VnhncndYa2FkTVVr?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 04 Dec 2026 02:25:24 GMT",
+      "detected_at": "2026-12-06T19:20:40.515835+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "a696f8bba5f83b847e65",
+      "title": "Captura de alias “Jimmy Martínez” fortalece la seguridad y protección de las comunidades en Guaviare - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ1F2LTdkbU8xWDY2OFl6TEhZMmh0TGE2NDdjQTVmSUxKbzlBaUR1UXlCdjBlOVlPUEU0SFVEZkx5MXhydFFyQ1lXWE9vV2p6V1dULTdIZUdZa3JVU3dOWXFxcUpvb0g2enN3Y0FsNEFIWXlKVzdOb2VtUUZTZ2FvTUhMLUFsbWItdkU4cm5OS09yTXhUa1hoaDNMZlJkbnEzS2N3SEkyRnBYNUxPSGkyckVuZmZsRVJzTTg2UjdMUQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Wed, 02 Dec 2026 15:25:00 GMT",
+      "detected_at": "2026-12-06T19:20:40.516175+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "85c7220e0e5f29af4bcc",
+      "title": "Policía Nacional recupera elementos hurtados y captura a un hombre por receptación en Aguachica - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTRpeHE1TEVTTzVNNldTZHNYbGxLVUotSU1ueHNLc0R5RjJQS1ZfUzY5RU5Sdk56OVdjSzd1QmpEemxLaGhxU0RIczF1dFUyTkFuN2Q3aUFzOTF3UlgzdEN2a0JITzYwdHRKMzA5RFBndTBqbnlpM3ZSZzU5V19LQkx3eU1yYVRGd212QlIxbWpMOHYwa1VwaDFpemZ6X0htczVYRmxkUEc4Zkk4YmNjTE9CcEtKTlpFUGNNQVBUaWpoZEZ1?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 04 Dec 2026 23:51:35 GMT",
+      "detected_at": "2026-12-06T19:20:40.516374+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "045ab3942395ebbd12d2",
+      "title": "Policía Nacional fortalece la seguridad en Rivera, Huila, con captura y recuperación de dinero hurtado - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUlRZDRsTmRsQkpqUjJUejhCeWV6U2Fzby1zZ3lpQzlBeFliMlh1SzkxSUQ5SXgtS3RjbWV0SlczZmVLZHV3ZmJoQlEyc0pQV3BkVV9MYnQzVVBZelIwaTU2T0pMc1ZWbnBVdnZLUXQyUGhRRHlfZDE3dUx3bUVzNGVHOXJDV3RoV2xRVDBEUmhlaDdKaEdfSVM4WVlEYUt4SmlxUU9OSjNVZG9QRF9KSUVnX21lMks1T244?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 03 Dec 2026 15:32:06 GMT",
+      "detected_at": "2026-12-06T19:20:40.516714+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "be14587b06d906ab661a",
+      "title": "Seccional de Tránsito y Transporte fortalece los controles en las vías de Córdoba con captura por uso de documento falso - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTWhUTFE4YXZYUENoYW9FZEkyY1AwaF9wRTJCVTl0cDdtbDBGbnNFSlNwbW5VSzYtY0ltUHFmNkpWN2tHWDUwQ25jZlpTdzdFenlLMEdxdWlDMi1nVFZHQW4wWjZIMEdhUnF1U05fQ3hOYzdzdUYxSl9NVklxWmh3QVVQd2NBUzJVRzVnOHkwNjBIY0ROemlGaTk1Wk5mTjgwZFUyZE1PbzFLZEtnbm81WFcxZWV6dFRkNUpaM3d6d3hMdw?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 04 Dec 2026 13:56:49 GMT",
+      "detected_at": "2026-12-06T19:20:40.516771+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6737897e620e7c521e14",
+      "title": "Policía Nacional incauta tres densímetros nucleares con material radiactivo en Bogotá - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUpkaVJjbzBPaERReDRxX2NudnBTcU5XNS13N0lxWVRWZUFJbjVqWU53bFhYc05XZk1fM2ducEtIWTVkRFRPd1ZkZmE1NzNjZkFuWUE3Uk5uYlNXSHhtUXZ2TmtrX3hjMTFaVDlnVFdodkN2b2ZsZlo3MU1ZVVg3dG9pV0dXUjNFWHZ5d29nU1NpdFBWYkI5LXFXSUg2aGl5bjhCd2dibFBlT0NHOEtUSW00eENwV2FlXzBFVg?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 04 Dec 2026 12:50:00 GMT",
+      "detected_at": "2026-12-06T19:20:40.517448+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
