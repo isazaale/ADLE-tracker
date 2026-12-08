@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-08T00:33:52.059319+00:00",
-  "last_success": "2026-12-08T00:33:52.059331+00:00",
+  "last_attempt": "2026-12-08T22:27:11.034270+00:00",
+  "last_success": "2026-12-08T22:27:11.034283+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 35
+      "articles": 59
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 74
+      "articles": 46
     }
   ],
   "events": [
@@ -5915,6 +5915,72 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Thu, 03 Dec 2026 14:25:00 GMT",
       "detected_at": "2026-12-08T00:33:32.623440+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "89482acbed9ee95d19ed",
+      "title": "Seis capturados deja operación militar contra la Subestructura Pacificadores de Samaná del Clan del Golfo, en el Oriente antioqueño - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaU80UGZ4ek4tWHVCd0I4dWQtcXNPQ2NYaEQtYTZXY01wS2FDX2pVZjNEUkd5RWRXZzFSQmlSeTQ4WGRleEFMOE93OGFQY3VXSnV2MkF4dkNyQlNSNUVQak1ja0s4M1R5Y1cyNXJpVWpKbnVZTjlVVjlaNDU4Vnp1RVBIRE1TLXE1VEdFS01OT1FPZ3NjYmMtOHRwQ2R4NUdySmFKQ01OOEx4N3JOWlFYbHdRWXBIdlppbHFkcnkzSFpzQ2syaTdTMVpMY2k3QVlfUmRzQkVKTFZRMEF4bUx2U1g3ZUpsR0dEOVE?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 04 Dec 2026 22:21:13 GMT",
+      "detected_at": "2026-12-08T22:26:51.365255+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "06ccd3a2701106f23599",
+      "title": "Fuerza Pública captura a dos presuntos integrantes de la Estructura Comandos de Frontera en Nariño - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXBJTGR5UmdOTmVndHdZdnhwRFRRWV84TmRPT3gwOWxQRVBIYTdPSlEzSnVWekF6MVIzT1dpU01nbWcyZEctdGNSajhfeG80SGtYaC1pTzJZQUx5RUhvR2h1VWZhWnY0ekZaQ2ZRS25COFczMWE5bEJ6OENBckdFTjhuSHVzaHVXUVNEdnNvbThTZU91THNDMXZMUG94bjBaWnIxZ01kY09mY0oxdVYxeWx1c0c0NVBGY1RtaUktaw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 04 Dec 2026 19:23:42 GMT",
+      "detected_at": "2026-12-08T22:26:51.365786+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "c60e759b6b64e4293357",
+      "title": "Ejército Nacional captura en flagrancia a dos presuntos extorsionistas en centro comercial de Villavicencio - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMlBCbXN3cGQ1TzhON3dNUktVbEQ5V3hNYkZOUXVrRGFkbGNhVUpUUG5mT2RGT3pUa0ZtMmlUSkk3WGdUc0tCcldtMjlQRndVVEpoV2pWRmFXaGtYbTk0eVB0Y3IweTMtREpmOTN5QXhSNndhWlJ6ZzYxVFpUMzk4MHBxU3c4OURENkxGVFJyMkY1Wl9UNXE5cEQ5YXhOZXR6UXZKa0dMVXZrQktobmctZktUMHdSYzF6bzF4VzAza19sNmdJQlJid3hVbw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Tue, 08 Dec 2026 15:59:31 GMT",
+      "detected_at": "2026-12-08T22:26:51.367921+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6eaab68f93c3a6ed1171",
+      "title": "El Ejército Nacional y la Policía Nacional logran la captura de tres presuntos colaboradores del GAO Clan del Golfo en Risaralda - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUlhTMnlRalVGc2d6TzY3T0R6MzBocjJDX3NqTlREbnlJVVZacUlVcFhRUWFaRFVncUZTZmUwVlRISjhHT1Q4Q2xzaERjYkRLN1RzSVdKckRxZVp5UnBfWEU4MTh2TUtWSTRHenczNzByWWF2ckJHeXF1MmpUcUVEZkJYYmdaWWgtX1dOVk96a2lXVl93V3h6QmM2TnhRQ0wyT2VYYTVVTVQxR0hYaDVUN2FId2FldHpiWGlaQV80LW85b0VQRTdoSXJHTDRhMFF6TkVxbU9MUU90b3ZnOHV6WnlDeXRBNmc?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 13:13:07 GMT",
+      "detected_at": "2026-12-08T22:26:51.368173+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "32e6103f9a3971eef710",
+      "title": "Capturado peligroso cabecilla de las disidencias en el Cauca: es reconocido por ser el tercer hombre al mando de la Estructura Andrés Patiño - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSkxEVWJScWJVdVptZTJWUVV1OUhVakRaa3E5TGNiSjNpa0l2dGFtbUl1LU9QTC1XaTdyMlV5dk5UVzIzU01reFFfV2x2bERHX3VQdmtpbW5nd1lEcUxQODY0eDFLNmp3RWh4T3JfaktGZklfRTdScDA1U0llV2thSlp1Q1dVTk9zS09Pa2pxX3EwZVZCVzB1UnhmUlBxVEhOdVpLbFRsSXZWMDhucVBnQTJ2TlNMQkoxaDV5QmJRVF9TeUJJVTlES2VHWW1HWTRnRHJ0ZTIyMXpsYWlTZnVJMGtwWHRMNXhwOGc4UGlQNWJOTDFXZGc?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 07 Dec 2026 13:19:12 GMT",
+      "detected_at": "2026-12-08T22:26:51.368478+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "dcc9ad320fc3856b2a9f",
+      "title": "Inteligencia policial permitió ubicar y capturar a alias “Arroz” en Norte de Santander - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMVR3c2hYX0xUbHRsVktnTVVBc19RQkp4ZUxlVGJWcXpITGZla2Q5Z1NaWU5JcGNJS1l3clRJWGxpZEVLUjFfOUFtQjlvTXRKejhrMVdXTUZOZzNLZ1ZVbjcwdWhSMEpxU2VLbjZlLUtJdDhsdnM2NmNOQ0tUQUkxLUwweklraHFtYTA0dDlwTjUxajhjX1RlUGtPWnQ4NTVxYU1LNnZxdlpWVEFac3ZFVUFR?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sun, 06 Dec 2026 23:33:54 GMT",
+      "detected_at": "2026-12-08T22:26:51.567099+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
