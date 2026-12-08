@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-06T19:20:59.951539+00:00",
-  "last_success": "2026-12-06T19:20:59.951553+00:00",
+  "last_attempt": "2026-12-08T00:33:52.059319+00:00",
+  "last_success": "2026-12-08T00:33:52.059331+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 64
+      "articles": 35
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 47
+      "articles": 74
     }
   ],
   "events": [
@@ -5849,6 +5849,72 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Fri, 04 Dec 2026 12:50:00 GMT",
       "detected_at": "2026-12-06T19:20:40.517448+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "679a9ec44a146f7556a6",
+      "title": "Capturados tres presuntos extorsionas con armamento en Nariño - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3hQcmoxZHlHMjBieEUxRXc5Sm1aMWJwZTNwRF9iRnh4ZlhtQmJDWmp2Um54cmJzMWZXSnJabnFhend0Qy1BX1J4VXVObVNYTWJEYV81aFhESkk1VUx5VGx5cGF2RDRCV2hGMDF5ZGFlV1E3TGsxWHZ1VVVST0F6RF9CZmxlT3dETEIycElB?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 07 Dec 2026 21:44:46 GMT",
+      "detected_at": "2026-12-08T00:33:32.302544+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "5f546424d3b44fc0789a",
+      "title": "Ejército Nacional rescata a dos mujeres víctimas de secuestro extorsivo en Magüí Payán, Nariño - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVFVhODRiTmZVTXJQV29EYU1aYTI0ZmJGMHh6ck1ydTBHUk85VWNkMDcxd1VlejRubk5UWVFUT1o4MmZZYkNobmQzaFlGZE1nTDdKQzEtS1NkMDZDMUVqRWNZdDVhVnhyQ1RqQjIxWnNFM3ZoQ2o4QmUyNDNJQUF2ZTl0elFHeGtzNjcwNUpQWHJBWm40OWVoZWFONzdRWTVlcHdxN1l1RkhhWmplU2VheEt3amtkTUZu?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 02 Dec 2026 18:13:12 GMT",
+      "detected_at": "2026-12-08T00:33:32.303266+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "88bee690932e4aafe14f",
+      "title": "Ejército y Fiscalía desarticulan el grupo de delincuencia organizada Ángeles e incautan armas y estupefacientes - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOFh0REplcmU3QnN4REtTMENzaVpkUll6TzROdGlmVjBqVlJIZ1czb1dEUHgwaDlHVDB6T3UwRlJmQzlKeWpweVQ3aXJyWjEzVjEwX05CU3ZmU1RiY1VtTlVRZVJZUDVnVFdoR0kwYWhvUVBXSk1FanFZVTZNTGxWZzZQYjROQklxdmh6VGNXTkN4UmJCWnZDcHNRT3pqTTB6dXRlUkdSWXFueVRPQ3phRFpzczVsRGttV2F5SUJ3QU1LbFV5c3VqSFdvSTJXblNo?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 07 Dec 2026 15:13:18 GMT",
+      "detected_at": "2026-12-08T00:33:32.303430+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "1d8aaaac6a646c43396e",
+      "title": "Combates entre el Ejército y el Clan del Golfo dejan dos muertes en desarrollo de operaciones militares, tres capturas y material de guerra incautado en El Bagre, Antioquia - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYmVnam0zMUZ4Y0RCcWtSdGR5TmhmVnZHaEJKUUtMbFFNMmljTXgya0RabzJvLXRXRl96TjVtcmtzNV9lQjRUMXRkaVJPX053aTlMNnZvdGtWYWd3OFc4T2wtNHUtZmxNNVBmc2xFZl9PZmxiMXg4cHl6LXJuMDRKUXdTTzloUWttSFdxZU1BNFY0U09VMExOYnIzSEQ1T2V2bUtuQ2ZFVUNQRXhDY0xPSEV3WTl5X0pWblo2Uy11OVhpM3Y0Zk5kaFJseFQ1dU5LWkotYzJGa1dPOGU3RjNhV1hUWG05ZHR6NlpRT2s0OGZ4eXNSYndVWkxKUXdvSVBGMlEtc1lYTFlYN2VUUmNmV3NrSmNKdUlXVlc0V29xRQ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Sun, 06 Dec 2026 13:04:54 GMT",
+      "detected_at": "2026-12-08T00:33:32.303524+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "a10cd6d993188d00931e",
+      "title": "Siete capturas permiten esclarecer 12 hurtos y fortalecen la seguridad en Urabá - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVEZUOWhFM2pHM1BvZ2ZJTzhEYW1Kemp5Y01iUXFWTG1PekRJUmdEamRsS21DM1ktQk9IMG9acmdvREdTTHQzVWp5NEpqT2lkVlBPNmljdUxmNVN2eEJtWE55LXNlQTd4bjB5bmYwcGxaRUhyWWF3SHE5cUhtUnN1Qm1XVjJBajlLZV83VXc2eVU4RkN3cnUyWUc3UUxfOUEyNnRIYl9vdEpCZ1l4aVE?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sat, 05 Dec 2026 22:59:53 GMT",
+      "detected_at": "2026-12-08T00:33:32.620261+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "c103f970474c20e68cf1",
+      "title": "Captura de alias “Joel” fortalece la cooperación internacional contra el crimen organizado transnacional - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkdrOHVPcGd3M3o1ZFVxdzFXQ3ZZeHZYazJ5NXcxZUxOeWlQZUNwQTNzT2ZBQjhXRUl6S1l6eThhNjVlODVvVDBLREZxVjE5LVdJZGFuaGJSTm8tR3FXMkxoWXdUdXdlSXgwWGU5M0FlRmlNSFhEX0RyQkZpZ3JNMXdrUFViN0lmOU9NS2l5TTJ4aDBQODBQcmVueXdnZ1NOeHhhQmg4VXJ1Tk1KZ3lwZC0xaEM?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 03 Dec 2026 14:25:00 GMT",
+      "detected_at": "2026-12-08T00:33:32.623440+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
