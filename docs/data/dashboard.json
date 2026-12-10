@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-08T22:27:11.034270+00:00",
-  "last_success": "2026-12-08T22:27:11.034283+00:00",
+  "last_attempt": "2026-12-10T01:32:51.124544+00:00",
+  "last_success": "2026-12-10T01:32:51.124556+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 59
+      "articles": 47
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 46
+      "articles": 42
     }
   ],
   "events": [
@@ -5981,6 +5981,121 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Sun, 06 Dec 2026 23:33:54 GMT",
       "detected_at": "2026-12-08T22:26:51.567099+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "92d0a88d3252d1ff3871",
+      "title": "La Policía Nacional  captura a alias “Comando 90”",
+      "url": "https://www.policia.gov.co/periodico-policia-nacional/edicion-3",
+      "source": "Policía Nacional",
+      "published_raw": "Wed, 09 Dec 2026 16:08:43 +0000",
+      "detected_at": "2026-12-10T01:32:31.954629+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "749b820987e7d80c6379",
+      "title": "Ejército captura a 14 presuntos integrantes de un grupo delincuencial en Cali - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYm52ZzVsSnZNTmw4TW14ai00Y240d29qZl83cnNrNmFlT0xWY2o1eTgyVDJtX2pyU1d0TXJkc3kxc1QwNzA3OElFREhOWXFsdE9xQUc4Y1B0YjZxcG43bnEzOGI1clRnNTlPSmdWQ0M5MTkybkgtelZURzNQRlI5V3k2QjU2eGFQbDJaNWtiTld6MHp1cEJDdjMwZ01TWEVtUDZn?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 09 Dec 2026 20:15:56 GMT",
+      "detected_at": "2026-12-10T01:32:31.364535+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "278c973b8429f4c6029e",
+      "title": "Ejército Nacional y organismos de socorro rescatan a menor de edad reportado como desaparecido en Mitú, Vaupés - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSWNKYWd1X3BMcjlab25aRHB3WVdLUVdLVlAzTUpWOHNkR0M5cmMtVWVIQWF0MVBaX2VjVkRiTWJPaktRaWE3d09qSzZ1R2Q2bkVvZllfa3hKMFRINEk3d1dwZnRISlVCdHAtMUZUUDBXVkloc3E2QnBxYkdlNEl5LUZUZlhTUS1jZlloRFZvVFRHaFZQYndrUjBUWUpFUnFVdHg5Q01QbmUySUh5THVaTS1RTzVOZFNLQlFqcjNFRWR4XzVkY0FmQUhxQTc1dw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 03 Dec 2026 13:15:44 GMT",
+      "detected_at": "2026-12-10T01:32:31.366348+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "f8288d32424149b851b4",
+      "title": "Ejército Nacional captura a presunto integrante de la Comisión Joaquín González del GAO-r en El Espinal, Tolima - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPam53Q2duSGpWYkkwUzJiUEhxNThrdlZBS3o3N21ZamZISGJBQTZHcm1iMzRGbW9aVTNVd2c3VmhraFZvR0RUYnU0OF9kclVyRV9QMzM2UVJwbTJldGVFV21LZHFRbXhFUy1UY2w1aUh6b2doNlJ6ck9pOWo5VURQTE9WNTNWZnh1dUh1OEFIWmZTY1UyWlJmekVLMDVPeEE4dEU4a2thQUlfTjJxQjhlMXlINjNsZXRQWkl1cnZFQTRmYkxaWUx0RmdEYTdvQU0?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Sat, 05 Dec 2026 17:07:20 GMT",
+      "detected_at": "2026-12-10T01:32:31.366936+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "774ccaa699d59da88082",
+      "title": "Ejército Nacional rescata a dos personas víctimas de secuestro extorsivo bajo la modalidad de falso servicio de transporte, en Villavicencio - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVWxLSEk0QkpJbUJYallNd0Q5Q21Gb205V1U2Z1NvUlotV0xIbzJkNjRFQTJGLU5EdDNET2UxSjVmVHBvSDhzT1RfcnFfbjNkWVJmVkV2bUNjUkJ1QUtmU0JOX09aUUtvTUMzZkp4UzdDRjN4ZDFhdWNsQ0JmNzJhaUl1RWIxa2ZkSHNxVWFVX0UyY3BCMjZZaHlFMGF2eEJNRjRSa05LSUxYanVHSjVqU3FhaV9haEY2TlkxdDlLVW9tWC1xWUxqZUtkdDU4cXNtcTBDbmZZWkRlcTBROTI4S0kwWlU2enpzV2l6aWQtUWdLMnQwOGc?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 04 Dec 2026 15:00:57 GMT",
+      "detected_at": "2026-12-10T01:32:31.367453+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "1ffc274e2f257d89adec",
+      "title": "Policía Nacional protege el patrimonio de los ganaderos del Guaviare con dos capturas por extorsión - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUpSTkY4RlViSUo1MFJ6Rkliakl6R2xHd2ZYU21za1ZuTHZUdVN5YVMwM0tBMzZveXlOeDBNa0UzQ1hUMWhDQ2tUemw0aGhjN3pObGRUTkpPQ0JmUnJmOXJHSEw0VldLNkFsUXZHZjJMS2JTU2ZHZzJLNmQwaFRfM1FjaVJPb0NmZjA0bXRyenEzdm1FWlgtNWlTcWZ5c3pNckNuVk1zT0tBOXhfa0VFZXQxTGUxWG9kLWc?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Tue, 08 Dec 2026 20:48:01 GMT",
+      "detected_at": "2026-12-10T01:32:31.566019+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "3d0bc0d9ffa073d43cf7",
+      "title": "Policía Nacional fortalece la seguridad en Neiva con 25 capturas y la recuperación de ocho motocicletas - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGdnRjZpSFY2RXB2OHozemNudU92b2VIMGRKb1Y0NGs1cGM3ZElaVUcxWWRIdnBsa0xZTm9GTldDRVFmcDdpQjJpdGNvWkFiLURlV1BNNUUxT1c4R09ZZHhLTjk4X1ZGWjdXU2FVcU5jaWlTN0lLdWJGZEltREZNN2NiLTdIcFV3a2hwOHhSTXZpNk5JUFpwWFNMUlE3czJ6TnJZZUtUTEcxUGdlVUxraTJ0QkI?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sun, 06 Dec 2026 13:41:26 GMT",
+      "detected_at": "2026-12-10T01:32:31.566091+00:00",
+      "suggested_metrics": [
+        {
+          "metric": "capturas",
+          "quantity": 25
+        }
+      ],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "3db573acb83cf5617122",
+      "title": "Policía Nacional protege el patrimonio ganadero de Casanare con capturas por presunto hurto de 43 bovinos - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdjZGcmwxZnhSVnZxMEpZbTdGWFhiWDhQaV9ZdmhEcTQwck1PWC1PUFN1RWJSY1I3bi1GVUt4RU9lT3lRdGQ1c3gxWFltdW9weFJfNGNuUlppY2NLNlgyS1F2LTJ4NUJMd2FjZDFZaFAyV0ZWOXBSSTdaLTBiUTNpTkYxNUtaMm52dmxoc20tblEzcXViMGE2enVNYmNJakstOC1jMDdwdjdUSFg3SWNHdzl0bTRCOFFWN3R5ZFpiOE4?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 07 Dec 2026 23:20:54 GMT",
+      "detected_at": "2026-12-10T01:32:31.566163+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "a71e9f8e39419d6dd426",
+      "title": "Policía Nacional protege a las comunidades de Nariño con la captura de tres presuntos integrantes de estructura criminal - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSVFsTFB0WEQtcl94b1lhSi1IcTEzaldIN3VGcjNNLUQ1cFA5MURZYlRBOVNHZG4zVVA3RTAxMUZaNU5tSXBPNVZGRUFtQ3hLNWtZU0tHYk0wMzVMaFdNS1JRaE1OeVpTZ2xvczZuZFVLdGJUeDBfby1YUjZtTVVsV0lUNHdBTmdvdmFIOG4yN0dwMERwN3pWWlBZR0hfUzlzRHVDdndBeU5EdjJ2dXYxSEdkckxOMk9YRUR1dTJ3?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 07 Dec 2026 15:32:53 GMT",
+      "detected_at": "2026-12-10T01:32:31.566791+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "5a512032ba99028afa5a",
+      "title": "Policía Nacional protege los entornos escolares de Ipiales con la incautación de siete armas y estupefacientes - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNajlCdzQ4ekdNNm5zcENzUDlHU1hwUDdHUXNHYUZEMlFTS0ZnTVBzV0M5UkRucXJDR3RWdWJDY0ZhRFRiMXlOMjlHdXJEODlWYU1DeTREZmpXT0pVUU1VX3JzaDFpbkF4UkRVcW9XZlFmMko4dW4xVkVwVmdqcmNKWmh0MFd6V2c5Tk9GYVVkd1V6Z1FhTHdDR2JxcHJGOExSdV9aZFIzQlA5clZCTjl6aFZZZ2tuWFViZ3c?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 04 Dec 2026 15:51:08 GMT",
+      "detected_at": "2026-12-10T01:32:31.566898+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
