@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-10T01:32:51.124544+00:00",
-  "last_success": "2026-12-10T01:32:51.124556+00:00",
+  "last_attempt": "2026-12-11T04:27:52.889553+00:00",
+  "last_success": "2026-12-11T04:27:52.889566+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -20,20 +20,21 @@
     {
       "name": "Noticias oficiales — Presidencia",
       "url": "https://news.google.com/rss/search?q=site%3Apresidencia.gov.co%20capturas%20OR%20abatidos%20OR%20extradiciones%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
-      "status": "ok",
-      "articles": 1
+      "status": "error",
+      "articles": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 47
+      "articles": 23
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 42
+      "articles": 34
     }
   ],
   "events": [
@@ -6096,6 +6097,50 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Fri, 04 Dec 2026 15:51:08 GMT",
       "detected_at": "2026-12-10T01:32:31.566898+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "4876ce06a25b93ec92c3",
+      "title": "Policía Nacional captura a alias “Teherán” y afecta la estructura criminal del “Clan del Golfo” en Antioquia",
+      "url": "https://www.policia.gov.co/noticia/policia-nacional-captura-alias-teheran-afecta-estructura-criminal-del-clan-del-golfo-en",
+      "source": "Policía Nacional",
+      "published_raw": "Thu, 10 Dec 2026 00:57:49 +0000",
+      "detected_at": "2026-12-11T04:27:33.496660+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "ae4c861133093780649e",
+      "title": "Rápida reacción de la Policía Nacional permite capturar a presunto implicado en homicidio en Cartagena",
+      "url": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permite-capturar-presunto-implicado-en-homicidio-en",
+      "source": "Policía Nacional",
+      "published_raw": "Wed, 09 Dec 2026 22:58:07 +0000",
+      "detected_at": "2026-12-11T04:27:33.496719+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "8afac07f9bd2e3d6f56e",
+      "title": "Ejército Nacional y Policía capturan a tres presuntos integrantes del grupo delincuencial Los Bolívar, en Bogotá - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZGtzOFpUZF9xX0VldU83anFKY016NEU3bVpPMDNxZDZPNV9VWERHVkNxQXd2ajlZNVpsWUFGSGFrblpBM3BlVmZpbVFsWnJHYTJuRDdFWkpxbUtKc1h4cGVobFRBbkZyYW1LRnNpajNTSlFEVC1nekN2Y0s3R3Vob0xVYktOZEpjVkFCMHhfbUhFUGhBWGplZjRNZHpjS2pHcnJTbmFSVzJvR0tzYkpMc21RVG1YY3lsSTlKdFp3WW8xUkdlMTJTdU84cXFYbVp0?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 10 Dec 2026 21:16:26 GMT",
+      "detected_at": "2026-12-11T04:27:33.119656+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "88af7d48f48d13daf94a",
+      "title": "Armada Nacional y Ejército Nacional asestan contundente golpe a los ‘Comandos de Frontera’ con incautación de aproximadamente seis toneladas de estupefacientes - Comando General de las Fuerzas Militares de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOczNBMl9UTDNRSGhjc2l6eHRqbkkzekwtV0Z2WUg2Z0lvR0trZzc4ajB5WXlyblpQdU5YMFRTMDFDU1lhbjkwMXBOSmZWUG9NaldsckJPMU42VUQxVE9IS1hsNDFoM29RQ0toUlJsbmVsNlNEY29iLVIwd2ZQRXA5THRQVWdaMVRDSm5VQ3Y1RTNLTV9WS0Rkc01yOWZUakc5OVh5ZmRwZDEtdFJ2cS0wcml4U1BIS2NwS19IeTJHel9pYmlo?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Tue, 08 Dec 2026 12:04:00 GMT",
+      "detected_at": "2026-12-11T04:27:33.120490+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
