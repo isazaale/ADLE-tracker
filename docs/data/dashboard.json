@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-11T04:27:52.889553+00:00",
-  "last_success": "2026-12-11T04:27:52.889566+00:00",
+  "last_attempt": "2026-12-12T04:17:46.504179+00:00",
+  "last_success": "2026-12-12T04:17:46.504194+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -20,21 +20,20 @@
     {
       "name": "Noticias oficiales — Presidencia",
       "url": "https://news.google.com/rss/search?q=site%3Apresidencia.gov.co%20capturas%20OR%20abatidos%20OR%20extradiciones%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
-      "status": "error",
-      "articles": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "articles": 0
     },
     {
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 23
+      "articles": 26
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 34
+      "articles": 36
     }
   ],
   "events": [
@@ -6141,6 +6140,149 @@
       "source": "Noticias oficiales — Fuerzas Militares",
       "published_raw": "Tue, 08 Dec 2026 12:04:00 GMT",
       "detected_at": "2026-12-11T04:27:33.120490+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "fd23db27f288e01aa5ca",
+      "title": "¡Rescate exitoso! Ejército Nacional recuperó a dos ciudadanos ecuatorianos que permanecían secuestrados en Nariño - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPamM1WFdYTDdzY3FrT0JqZ0wxZ015WkpORVJIX2VXOEk5cG5faURYbk5ac3R6aDR6ZG5UekVoUkU1TFRfaUlLcVhzQ1k0VHgzSU5yUUhPMWFFX0V1TE9QQmhTOS11UDVHa0VUc05kQ0s5dlQwTnFNN0RMM2RpMEhsTWduWGRCeEpxbGlaaDJob3kzM0p6MHFRNm9STkZmRW5UMnBfMFVSSWtkcDh1QnNRcFBPYXAyZkNsS3ZYeGtlcUF5MWJIWWtoLWJvMnczWC1kQjZHRXVB?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 11 Dec 2026 23:02:33 GMT",
+      "detected_at": "2026-12-12T04:17:26.793184+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6b137f07935cf94e17cc",
+      "title": "Ejército evitó presunto pago de $400 millones en extorsiones en el Huila - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3VpVXEzM1FPeFZtY3dPRWV0ZGlRTmcxNDE0bGNMNVg2SnRhYTJzcXkwYXc4QzA4VXpfTHY3OURVelNUNGpzU3NCbzVJcEVVTm9JUjRUeHNOQ3RRTXdZTHVoamZvd09lNGVtc2NDX1M0MEc0MkllQjhLX1FXTmE4QTkwaTdsZFM1UXROYjFjd0hLcHF3NnFvbkF5Q2NPWEFw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 11 Dec 2026 13:12:15 GMT",
+      "detected_at": "2026-12-12T04:17:26.793728+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "ebf09c5f8e1394f13738",
+      "title": "Ejército incauta 515 kilos de cocaína en laboratorio de las disidencias de Iván Mordisco en Guaviare - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeGtGdnZIVWZlRWc0ZU1KSlZrNUY4Vy1MUjY4ZkdhaVZVald1cmZpLWRkdWFNV1JPVEZzbkc5X0d6aG8zZ09VQWxuMTJ5LVlRZHM5ZmxNckpMU0F1QWhHLXU0WV83SDYydWd0MG83Z3dYVDVXZEhsNlVnemFnVnJqWmp3MzQ0RG00cEFKYWJfRF9iM0Z0WWZQS3hXRVd4cnVmV3piUHdlS3BoZ2RhNzY2R0dCelRzd0ZzMDhMRUN2bUpnQQ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 10 Dec 2026 12:50:49 GMT",
+      "detected_at": "2026-12-12T04:17:26.793872+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "a885b9189e49f500dab9",
+      "title": "Contundente golpe al narcotráfico en Norte de Santander: 400 kilos de marihuana fueron incautados en el municipio de Toledo - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY1RjZThtZTZ5Q0pwWFBVYlE3RUJRQUY2Y09UUFVKNUZPOFVsbzB5LUpXd2ZxbXFnSDNlczRvTnI2TzN6em1WeVJ4WUFjRVlWUnBKTUpubWJWZEtyemIxaWNpcl90bFd5WlluX0stWHVaS1JjUjJ0bzV3QVNYNTFyYWMtMEFIQXl1MU1YejZiWjE4UTRpUUJPQ0hzYVVOR25SRjNBenJsN1lXM3BVZzQwMThUT2VqUG00R1h3SUlvMHd0MXd5REYxeW5VUlhnRGxiVllmTU1RWXNLQlZlVGV2cGw2S3g?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 11 Dec 2026 20:51:54 GMT",
+      "detected_at": "2026-12-12T04:17:26.794100+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "1437ffab94c824c3fbd5",
+      "title": "Ejército Nacional incauta más de 10.000 mililitros de ketamina en el departamento del Quindío - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT20wN3NpMnJ1Ykw3MnhLbnBIaFZVQ1dhenQ3c3pMTnRwMEZMMnYtTFUzeGlaV0lObUFNMnd0N01vc3N4WTZlRG5EbmZsa3Atdng4V2JWQ3ZZSWNmLTE1Yi1xOTdUMFVCNmxwRlowazRUNUk1QVUxRjRWb01QSjRhSGUtY1dBbGdVOHBtQkY5Nm05ZUxxTTZja3ZDRXdsZDk0Yk5ybWF1dW44aGhlQ3dsb3p6OHdpR0J1ZllsUg?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 11 Dec 2026 19:42:22 GMT",
+      "detected_at": "2026-12-12T04:17:26.794239+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "7bf4aff3269e0f2dec82",
+      "title": "Cámaras de vigilancia y rápida reacción policial permiten tres capturas en Manizales - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFFfWmdKRXE0Q0ljM18xaWdfNVZibzMzeW8yM1AxblNrNVBLcGhtZFpaWUEzbXRwcVhGMHJBamdlamctdFA4SERvYnZaWHF5cF8zTkZjLV9venEtbTZkN1ZJOTZZeU54ZnhMMkZmOFd1MXNGTWJVb2dzSHByTFI4clE5NnNrdVZhS0hoRkxnNUFIOG1SMUQ5azJMaFJ4dk1xSk9HWmVvX3dTcUlKcHJOc1VWRnI?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Wed, 09 Dec 2026 12:26:27 GMT",
+      "detected_at": "2026-12-12T04:17:27.009034+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "e36c44beb365f0de0744",
+      "title": "Policía Nacional protege a las comunidades de La Guajira con siete capturas y la incautación de un arsenal de guerra - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT2hHVEhTWkFEaDg2S2JjVXZDU1V2dDE5LXI2YTVjc0dTSlZTQjlJZEZIXzVVc0ZHOFZOOVJhNlR6RlpDYzIyRTBYRWxkYUNpbUJpZWx1MU5PZjZHbEVNMThucGRlSVdNWjNScGs5UDlrZnRaNUtOUDZUQ3FxREdON1p1dlBnNXkxV3BMdXUzc2ZmQ0ZnR2RuWVZib1VOT1hpY29HY1JFNUhoMnE1ZnVNUERlMXRuZW9HaFFKdmNGdmUzME0?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 11 Dec 2026 12:31:12 GMT",
+      "detected_at": "2026-12-12T04:17:27.009333+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "2edcd503fd8267ccef25",
+      "title": "Rápida respuesta de la Policía Nacional permite ubicar y capturar a dos presuntos implicados en un homicidio en Manizales - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWDZfZFZ5b01DTE5NOTJGZFR0d2pJeWFDRUxTUHJoRmkxNmJxejZvcF80OVBYY3VmUjRTZEx4eEVPSk9jczFlNjhLenNHWkdFanY0RmxEazhaLWk4M25FM3NtMGtTbmhlYlRLemFfQWJpWHRqUkp3UWRzVGNveDlVYUFJcHhmNkI4RmRXdzVsdEpyS254X1ZsazUyZ1k0Q21yWlFwTlFISlpielNPcXVkcVctZm4xM2RneUxBOGkyUHI?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 10 Dec 2026 17:06:02 GMT",
+      "detected_at": "2026-12-12T04:17:27.009650+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "98624b658216a41fd441",
+      "title": "Rápida reacción de la Policía Nacional permite capturar a presunto agresor y proteger la seguridad en Montería - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWEpwUVJJMGRRWnUzazVJSXVwaHFNUE1IYncwRGh1OF8tTExGUk1CNFJzYm9vbXllTVNDWkt2Y3UtT1dfR1g1WkIzRTcwNWdYdEpNS016UDFlSURWdllsRmd6NjUycE1sODFzVXVfNTJUeWRWVDEzZ1VhUkVwTVJlTkJ5My1ZODZ2bklwSk5ybzhyTFotQkNEamt3V0RZaE8wSjNkX1FnVEpvMDhhV2plbDg4N3I5SXR6WWQxOVNyd04?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 10 Dec 2026 20:24:14 GMT",
+      "detected_at": "2026-12-12T04:17:27.010785+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "390c8498c0e9fc01527c",
+      "title": "Denuncia ciudadana permite a la Policía Nacional recuperar un elemento hurtado y capturar al presunto responsable en Montería - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVndGUGkyRlc3OUJPSnBpejV6WmFqTEpmNThVMXFFclNwblpIQlVEZVdJcjk3RVJVUE1FaXJNeWE2YjhSdWc1b25xTFhMdEV4QU8yOGFDZ082X3lwdGVDbnRFOGNjdnlsVnJfaHdzdktZZnBKbzN1b0hWUHBZNjdlTm5SVWRXYmE1aDV0c1JRVkZJNXNoc3B3YW9kRUM1cXRPNFNqZ1MzTTBnM3ljRzRGWDR3Zzg0SUFfbkUxNw?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Wed, 09 Dec 2026 21:58:27 GMT",
+      "detected_at": "2026-12-12T04:17:27.011684+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "39d497c6b7539783c8bb",
+      "title": "Policía Nacional protege los derechos de la niñez con una captura por orden judicial en Montería - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaUY4M3JpWUlQRDIycGxrY1NpMnd6R2hFeHdiU2VqMFZyeUFxd3pCM3ZWUVd3Q25HMFlIU2kzMHBqRzktWmJpYzhQY2FRbHBCWEE2dUFId1d4dUZIX0pOamRKNGdfQnJqWE9neFNPUVJCcGxHcm1ITDdoYURWTVZ1MGpDTTFrXzlMX0RVeU1FSXZWYUxqQVBfYjF6RUhGbjdXU3FOMXhsUUxYbURMaGdXR0xBazNDRWtvcWV1c0k0dUFuSVk?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 10 Dec 2026 21:20:08 GMT",
+      "detected_at": "2026-12-12T04:17:27.012139+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "743678ba557b88012ef0",
+      "title": "Rápida reacción de la Policía Nacional permite proteger a un ciudadano y capturar a presunto agresor en San Pelayo - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaEdHaUhrOURLQlc2MkRyNzJzcnI0ZVdiLS1IUlVtek8xb3pWYnpsOEhHM3AtS1NDOXllVGdSOXFMVnJ3dlJOU3dQTmpSNEpZeDNLUm5mcFlMX2JVb1R5bFNYSHBPLTdrRDhwUnNtRHNOWHdEOXMtdm1fdUV2anA5V1dQaG9VRmpwQ25yYURpRjZMaXdQX3NGdDh0bXBjZjJpS21rTVhPSVVaaTRHa1BVN3FWQzhmTGxLRHpXaXZPLVYxOUtG?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 10 Dec 2026 21:29:13 GMT",
+      "detected_at": "2026-12-12T04:17:27.012598+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "33f767f08bf0f1416f80",
+      "title": "Controles de la Policía Nacional en la Terminal de Transporte de Armenia permiten capturar a un requerido por la justicia - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW43WWlHREM5WHY5YlR5UzVNNjRRTS1FbFFKLS10VUNnSEZMV2pzeUdjSVZHdGFyLUEtY2hDMEhxQm5MMmJ2eFVVbFdpcTFEcmcyc3U1UTJpSjJHSEZzOGlPV0NmbWFFeTBtSUxKUjRJeFFSNl9RYjJLMHpyWXBlMl9ta1AtbHZVUXdpSnBnU3JtMmhnajNDc2xsV1N0d1dmZ3ZFc1IxSnBhQmNlUktyQ2psQ2RzMkFPelNiWWFzRko?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 10 Dec 2026 15:57:53 GMT",
+      "detected_at": "2026-12-12T04:17:27.013089+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
