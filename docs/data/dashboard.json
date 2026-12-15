@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-14T02:31:17.488925+00:00",
-  "last_success": "2026-12-14T02:31:17.488940+00:00",
+  "last_attempt": "2026-12-15T08:43:48.195891+00:00",
+  "last_success": "2026-12-15T08:43:48.195906+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 14
+      "articles": 12
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 45
+      "articles": 30
     }
   ],
   "events": [
@@ -6349,6 +6349,83 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Wed, 09 Dec 2026 19:30:00 GMT",
       "detected_at": "2026-12-14T02:30:57.958240+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "a122c9944f96678de0b7",
+      "title": "Policía Nacional avanza en la protección de las familias de Barrancabermeja con seis capturas y la incautación de armas y drogas",
+      "url": "https://www.policia.gov.co/noticia/policia-nacional-avanza-en-proteccion-las-familias-barrancabermeja-con-seis-capturas",
+      "source": "Policía Nacional",
+      "published_raw": "Mon, 14 Dec 2026 15:45:06 +0000",
+      "detected_at": "2026-12-15T08:43:29.091318+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "f6548e15520ac5bfd782",
+      "title": "En Antioquia, operación conjunta de las Fuerzas Militares deja 20 integrantes de estructuras criminales muertos, dos capturados y dos sometidos - Comando General de las Fuerzas Militares de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUR0SVJJUmxaX2V1SXBHQTJSQ1VPcWd3ZFNUOWtyZFJoZHJ5NTRmYkJMTlB1eXJPU2RDcHFjMUhqVXBEUC1kVmFUTEhrVHlqWHhhU2JZeDF2VHF5SHBJWlFXb3hObFFmUE5mSDhuNm03M1RkZFFfblR4MzNLTmpHdHdvOUZOeFFmdV9fcmZ6NkNOck92LVRXOWdXTXpUM3p6MVJMcVhnMER2b1BSZ195NjdiQWJuRDdMeWNGa0p0MW1EbnZC?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Sun, 13 Dec 2026 03:00:10 GMT",
+      "detected_at": "2026-12-15T08:43:28.344147+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "00e27daae465abb8721d",
+      "title": "¡Rescate exitoso! Ejército Nacional recuperó a dos ciudadanos ecuatorianos que permanecían secuestrados en Nariño - Comando General de las Fuerzas Militares de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzWTJBODZiQkpYd21mTzRFREFTOVNKTlVlYTJ3ZUtyMG4zRkFGYWRjazg4VGpZam14WkpvQ2h2b29rYTJUT0praW9IaDBFZw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Sat, 12 Dec 2026 03:35:06 GMT",
+      "detected_at": "2026-12-15T08:43:28.344361+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "e75a66f105dd489e3376",
+      "title": "Golpe al Clan del Golfo en Fresno: Gaula Militar Tolima logra la captura de cuatro sujetos por extorsión - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdWQ3XzQ3ZlhKQUotcXR0YmZ3M3dpUVQ5VDhSQ3REMmlIVDBOelg5UjFnSFoxX2FyejFTOHRWVmxkdHpwUjRFTFNGenpfSGVzMjVxeVVJVWo5U0h2eGJUSWpXZGprQlh1Y2hqbHVXT2tEV0lOZEVjSXBPcmpFN3pLMWF0NG1LQmdKWkZJbXBxd24wZmxaeVdvTVB3T2ZMVFlwQzdjbzRuWi0tUU9tOUU1a29ZR0xYdzY5NUtRbzNUUWExYzhKZFQ0RWdYRQ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 14 Dec 2026 21:19:02 GMT",
+      "detected_at": "2026-12-15T08:43:28.344407+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6240ff4863fca120f12e",
+      "title": "Policía Nacional avanza en la protección de las familias de Barrancabermeja con seis capturas y la incautación de armas y drogas - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEtxTFJVZ09ISW1fNnE2VW5qMDNpR29RQ2h2M1ktQlMydTRIYWM1NWVqNDBhX0JBdEpQNkluLW4xRHprbnFxd2dzdnRVQW5mVkFGVTlCYnBTZVdBZW5qaTUxUjJpRWQ0RkNjUVFhTEJtSW9HOUN3ZVo0WVloTDBhVW9obUNELW1XcGozRDYzRlYwRk5BLXNhdmZkdWN3SGxlM1VlOGpGZklVNjZCd0JNd3hibHliNlpFYzlB?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Wed, 09 Dec 2026 15:44:24 GMT",
+      "detected_at": "2026-12-15T08:43:28.620096+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "4f96e087793f27e062ad",
+      "title": "Policía Nacional protege el patrimonio de ganaderos y transportadores con seis detenciones por extorsión en el Meta - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUlJTNVhjY3l5SEdJc1BIdDJSS1RhZDRHYmRocUFBZ1VUZUJNTEpQTzVVXzRhUHpQWmZZdjNMeW9mRFNET2N0QVBzTUpIbjNqMlpOOUVjZWpPc0N2eWdQRmhyRTZVNnRqSkp1ODRucUY4aWw1czdKdUFzdHA0Mm92UlpZYmVLSFdxN0dqRm9XemNnaEVKSk5TX3lYaVJWQjF5OHdFaHk1OHFPVWd4TnM5OVRnMHJkQVJwbVplNnp3?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 11 Dec 2026 14:06:30 GMT",
+      "detected_at": "2026-12-15T08:43:28.620691+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "ad694cc18ea1958632dd",
+      "title": "Policía Nacional recupera espacios para la tranquilidad ciudadana y captura a dos presuntos expendedores de drogas en Manizales - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQi1xcmo4RjNpZHNQVUgzblZkVG9LRW5sb2pvVkIwZlNZZ2NkTEJOVVQzOWN0RlBLZlNxT3JUOU5BNDNmSktfNDZhS3dncUIzYUEyeXVJbG5ucEMySEQyTDhkS3VRLWxDVUR4cENTYXlXLVJ4LXI4dEwxbm5PYVFCOFpMNmFiR296Snoxc01VN2xaVWdoQUVaZ3g1a1FkZ096TVc1Y1liQUZQekdVRm1aZXBnYno1N1VWYXlJ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 10 Dec 2026 20:49:07 GMT",
+      "detected_at": "2026-12-15T08:43:28.620974+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
