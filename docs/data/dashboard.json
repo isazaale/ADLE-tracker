@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-15T08:43:48.195891+00:00",
-  "last_success": "2026-12-15T08:43:48.195906+00:00",
+  "last_attempt": "2026-12-16T05:04:23.833106+00:00",
+  "last_success": "2026-12-16T05:04:23.833122+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 12
+      "articles": 10
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 30
+      "articles": 28
     }
   ],
   "events": [
@@ -6426,6 +6426,28 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Thu, 10 Dec 2026 20:49:07 GMT",
       "detected_at": "2026-12-15T08:43:28.620974+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "2a3d72ec58956cb0fbc4",
+      "title": "Golpe al Clan del Golfo en Fresno: Gaula Militar Tolima logra la captura de cuatro sujetos por extorsión - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWTRpcWtUOUJFM3o5ZFNYOVVfNlY3aDZYNDhoNTlON1pXM2lVdEdUUy1PM0NHZE9lbXRHTkxCUzNTTzVPWURFMXJENXc2SGxHOE12S0VENUJRbzJhTl9Fa21VcHRNLVI5VTFOb25kVklTR2FkSGsxaWV3TWdvd29kZm5vRDJyaHcxUWNnOHBnTkR1enBGLTNGMXNrM2pWV2duUGt0b1B0UzlWQ0JoeklEN0M5a1BYdm5XR3pGZlV6SUs1T3R2LXc?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 14 Dec 2026 21:19:02 GMT",
+      "detected_at": "2026-12-16T05:04:04.020401+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "034da74370e92fdc639a",
+      "title": "Rápida reacción de la Policía Nacional permite recuperar cadena de oro y capturar a dos presuntos responsables de hurto en Cartagena - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0NpTHk1TjB3SmN1YmhrMUVFQS1PZGpGVFZVc2ZITVhDTXJzazdITGpkN3d2VlBKVWNPNUliYVYzN2xnLWo3LU1hTE9rQ282cDd2UWZtS04zeG5ENFN4RDFhbWRIUmVOZnN4c1FISENrQVVTYm1fdFFYWVZuYXdSS3ZFeEllZGJ0UUVFbHBWY2Z3THp2TWpPajgtRlJTaTlsYlZXeDUxUFdnSEhZN21XT0x3OUtCTUc0YTJr?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 10 Dec 2026 16:49:36 GMT",
+      "detected_at": "2026-12-16T05:04:04.239109+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
