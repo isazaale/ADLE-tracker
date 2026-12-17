@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-16T20:19:27.895465+00:00",
-  "last_success": "2026-12-16T20:19:27.895480+00:00",
+  "last_attempt": "2026-12-17T17:14:28.243043+00:00",
+  "last_success": "2026-12-17T17:14:28.243055+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 9
+      "articles": 7
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 17
+      "articles": 24
     }
   ],
   "events": [
@@ -6448,6 +6448,105 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Thu, 10 Dec 2026 16:49:36 GMT",
       "detected_at": "2026-12-16T05:04:04.239109+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "30f65ccc2625a77134e4",
+      "title": "Policía Nacional fortalece la seguridad de comerciantes y transportadores con ocho capturas de presuntos integrantes de \"Los Satanás\" - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTFU5WnNzRzVfUm1MRlFINHh3RmYyMFYyMmZVYlRYbnN6YmdfRm5WTlVEQ0tRUUMwN2JRV1lOQ3pNQzREbzEzU0FEUncwcnZweUdFdzNqUkdxWDB5elR0LW5lQjBGd2I5TzJiaDZxQmVFajJRU1JtcHN4OVVNY2hscGp3UEtBeTNKUWxwR0hHZUNEenZRRUlfdW9JVGF1UnhibVFzajBtaXh1eVlHTDRUSmtwc1RQbGRwX3c?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sat, 12 Dec 2026 13:00:00 GMT",
+      "detected_at": "2026-12-17T17:14:08.767444+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "0df24c9387939feb0a8c",
+      "title": "Policía Nacional fortalece la seguridad en Tunja con 12 capturas y la recuperación de dos vehículos durante el Plan Navidad - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUDZxclhMODFQaUZ0cmVBRW13cmtXX2ZSWU1QeHBkLWV6ZEJxMWRsVHZxY1FzclRSdzhqS18zMndsZGFWWEM5cjQ4RXppVERLQW1UX2xraVYwc1p0eFVIdDB4TWV3UlNjZk5NQjg4WkttOEVVMkNrWmRJTTY1TmI0NGRwWm1nTDVUUGVZcUxUNzUwWjhGOU1sMVZQckFCeU91alF4OVFORzAzdWNSUllzMk1XUUpjaVlwcGhLZ0dxYk8?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 11 Dec 2026 19:59:04 GMT",
+      "detected_at": "2026-12-17T17:14:08.767570+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Balance acumulado o porcentaje",
+      "status": "pending"
+    },
+    {
+      "id": "4501f6c65f1adeca6a41",
+      "title": "Policía Nacional logra seis capturas y recupera tres motocicletas durante operativos en Neiva - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVl6QVZDcFJoaWZGcU1tQTVrV25jeWhTT0dyMWRBN0hxejlXR1U5RlVBTUhObERhRHQ4SWwyV0xMMWlzUjNFcHkyLUZnQWVhaklTaG9laE9hRGVKYVYxT1pIZzB2RFQ2ckpsY1dWV2JuMGM1aC1od3dlbE5pbnMxRV9rMGRJLVpnZDUyZy1aTXlJN0RISS11VV9uRm1LUVVUd2pfN1BGX19qdm9EQXVrQ0NaMm9KQjJRSktvNnFOUmhhWXhL?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 14 Dec 2026 15:05:56 GMT",
+      "detected_at": "2026-12-17T17:14:08.767722+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "bb571fb0ecd1bd86d9f3",
+      "title": "Policía Nacional fortalece la seguridad en el norte del Valle con la captura de dos presuntos integrantes del \"Clan del Golfo\" - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTy1LaTFuWThaZmh0LUQ3eFQ5YnhZbnlyUjd6V2UxYnAyNHlvTTVKQWRvVmNpenh0UW1OWFliTmk2cnMyQjhTbnBHNW8zdXRuUXg1aEc0YkFNWGxVc24taVM2dEtuTUhCVUh6YW1QdURFUTFGMU00a2k4TU5JVE9iM09oem5IVTNhbEZpTFdvbXgtZEVHTGlJVVdfcWU2RTZRcENOTlBUR1FkTkdNeGhqWDFaVnI2SlE?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 11 Dec 2026 20:59:07 GMT",
+      "detected_at": "2026-12-17T17:14:08.767935+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6da82643461f3ece85c9",
+      "title": "Policía Nacional evita la comercialización de 240 cigarrillos de marihuana y captura a dos personas en Cúcuta - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjFINDVIV0NhTWJ0MWw2b3RMZkNrS0xhOVNyWndOUTFrUXU2Q2Y0WmF0bkFtNXlLRkFSdW1oTEFYTXg5aWtGUmFNajZPdEhReXNEZ1o1QjA2SzkzNms1ck0zOGF1bzA0NWtNQzIzTFVuejFTbXRQNGV5RkkwZzg2Vy1teEg1TDVKeC02cnlpOEZLYUZLcWxvTjkzeDZpU3oxZ1dXS2RCNW10WURNcW1mTTFtR0sxa1h2WEtodnlZck5fQQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 14 Dec 2026 15:12:33 GMT",
+      "detected_at": "2026-12-17T17:14:08.768111+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "649b27363cb35e5c4f8e",
+      "title": "Policía Nacional fortalece la seguridad en Bogotá con la captura de 10 presuntos integrantes de \"V-For\" - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLWVjeDR4WkRhWXBiVG01WG9nd21YdmZULWtEYTRoekJqX01sdnpMWEZRejl4M1pldVdkbFpWVS01X2w5QndrMlBrZ2p0TVF4b0FCZWZQQWpNclZaOTZBRE5mUzV6NXVibHVtejdGUHhJcF84VGJUNFFCWXF0WS1rUWNiSW5HZG1QeUMzYjdONFE2eEFBN2JNMkFGUEo4ckhvNmJ4dU9vcVdwLUNyOTdHMGtmX1Y2SXNLQnpCTw?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sat, 12 Dec 2026 13:00:00 GMT",
+      "detected_at": "2026-12-17T17:14:08.768278+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "3c82028671e7b8d6edb4",
+      "title": "Policía Nacional libera a dos ciudadanos víctimas de secuestro extorsivo en Nariño - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdGtyYzVkaDRHZWVJcHdjWjhrc3AwREpqdkNzSXZLZVkzSVdVVTdzZlRha2FJOUlWRUFJSld2Q3hkTGdKRzJTakpyaEZ0b3h0bHlUdzJxUFNjRjVrMHhOTVAwU1Qwdnc2RldwTUJPYi1keUVIaEZOSEJuTmIxaFluRVhJdWJ1SWlqSlRXWm9IM1d5Tk14TFRlTE5hNkt2VURLQnF4aktnX3JjZGJvb1prY3BR?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 11 Dec 2026 22:46:10 GMT",
+      "detected_at": "2026-12-17T17:14:08.768709+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "4091e0afba5b173bcecc",
+      "title": "Policía Nacional fortalece la seguridad en Quibdó con la incautación de tres armas de fuego - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSjV4bENmZWN4TnJOMk94d3FDd3FSdmw3SEYteW5ReERSNHk2YWlvczdFc1BKSmJTa2xjWmxTa2RBNUFTUnFkN2RmaWxpMlF6RUJ4SDBGVm5yT0pxYjNHNkg2WDRyZHZyREJxaHJ2YlE5b1hYZUpsanhnQUUtcGJObEFVX0ozUExGTEo0aWhEdnc3X1BrSTlvbE9TaVF5a0c4cHA2Uy1HbWNsaU02R1FEeU9KaWo?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 11 Dec 2026 16:47:30 GMT",
+      "detected_at": "2026-12-17T17:14:08.770056+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "7a8059fd3faae2a028c2",
+      "title": "Policía Nacional retira de circulación cinco armas de fuego y captura a tres personas en Paipa - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUpVVWhpckl0aHRhQ2RxLTY0WVM2VDM4R1EzX2kxVlVILUZsbDRiTVhqMWhMeElKV2FvT1J4RENoN0hyODJZN0dVTGV1UzBIYlN6WW90dzFwSnoyZGZlcG14MEZBdi1zSVphSlpxVkstdjk4elZwRm04X2NiTkROYjBJcXo4VzZpcnF2SDRENmQtZHdsUVd1NHdrM3NCcDlzaFNLNGtVNmEtQmFCSmEtUjRQVExwaF9xVGk0?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 14 Dec 2026 14:19:23 GMT",
+      "detected_at": "2026-12-17T17:14:08.770610+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
