@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-17T17:14:28.243043+00:00",
-  "last_success": "2026-12-17T17:14:28.243055+00:00",
+  "last_attempt": "2026-12-18T16:49:06.226262+00:00",
+  "last_success": "2026-12-18T16:49:06.226273+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,7 +27,7 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 7
+      "articles": 29
     },
     {
       "name": "Noticias oficiales — Policía",
@@ -6547,6 +6547,94 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Mon, 14 Dec 2026 14:19:23 GMT",
       "detected_at": "2026-12-17T17:14:08.770610+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "a50603fe5f5039ab92d1",
+      "title": "Ejército Nacional incauta 15 semovientes de raza cebú, avaluados en 45 millones de pesos, en el Meta - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWpTY0NXbzFTMVo5TXNiSkNYR2JnVko0ZUxGZDIzbnZCdThIbzBOUVRETk81MnI5M1NDRjR1NjNQSUt5ejRuYTFScmlvZWhadTVmY3A1a3lYUmFYVU9BNHJobUE1dGVnU05fT2J5SERKVktOaDAzWUV2VWQ0YWNaR3hrNTExSHhmQUVEWVFCR29mZkpBbVU1Q2FtTTNmLUR0TkU2TXZoU2Z4Q292NkktNjh4VU82ZUszUzZzc3l5NA?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 16 Dec 2026 17:44:04 GMT",
+      "detected_at": "2026-12-18T16:48:46.383475+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "c7c324a2d6461fd4de8b",
+      "title": "Dos presuntos integrantes de las redes de apoyo al terrorismo del GAO ELN fueron capturados en Fonseca, La Guajira - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRnk5VnBmUDNOZUJTeWIzcFB2Z1FmUmFpbm8tX21zX05INEE2endqR09GYjdaU093ZVN3UElmTnl5Q2tmYWcyWXVNdVFENnVmcXo4T0dmdVlhb0w0WUhzSW1FVEFtOGhSUW93TzktN3BQcjZ3M2Q4MWFyNVBZS25GUi1XUlA4blRsaGotVU12X2F3LWlWaEVxblU1V2RhLXV5RlViRXFIQjVWZklUVFU3dWZURXB6MTJkSWVZTnphS3ZqM3BkNl9EM2lvWWxxdWtueU1R?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 17 Dec 2026 20:14:46 GMT",
+      "detected_at": "2026-12-18T16:48:46.383625+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "118a1a81c161abdec56a",
+      "title": "GAULA Militar captura en flagrancia a dos presuntos integrantes de las Autodefensas Conquistadoras de la Sierra en Valledupar - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeXhoT0Q2cGhheFdPNU83RGV0UnF5MmprRUVzZlJfQzNNWW9aSHBmZHp6ai03OU1RWHQyd1d0eU9NUnNHblA5RXNBcEcxS09zckRpZDdMMER3Qm1zREpjc2FSbkV5Q3Riakl3S2VncUZrd2FrcnVQMVNJNDJIVWRQZW5xcEctQzh3U3dKNHkxU2JPb0NONXBmbklfeHppZzBQNHluZFZOTDVkRF9GQjc3QkRkcmJ3Sno5Skk0dDR1NndMb2VQbGE1Y0dEVERtd0NBeE4tbjd6YlYwYm5QM2JmOFRKXzlJdlVq?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 18 Dec 2026 14:56:33 GMT",
+      "detected_at": "2026-12-18T16:48:46.383709+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "ab9fc55729326af63e24",
+      "title": "Ejército Nacional captura en flagrancia a presunto integrante del Clan del Golfo en vías de Pueblo Bello, Cesar - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcF8wTWtJVUJ6NW5UNExhRG9BOXJfUDQyOTNVNEI3Q0tNc0Vzb1A2bDdUOWNZUFpTVm1xa3duaU5tdW5tWlVKc2RDWUJmd3pZeUdoYUkwWWRnY093cmlVYnVRajcxM0J1a2dlUUdER25mb3ZvQk1yemhMaWhqMGZ2TXFUOGN5M055aS1ZbW1fVG93b242TFFlbHR6NnlIQXc4ZHB0UUhiSnhxSWpCNml4bTB3SHlPRS05Y2NPVk0ybU1HX1pHcnVOSXJiWnNBQm8?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 17 Dec 2026 20:13:48 GMT",
+      "detected_at": "2026-12-18T16:48:46.383755+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "b2b87d21ca3514042593",
+      "title": "En esta Navidad, no caiga en la extorsión: GAULA Militar Cesar entrega recomendaciones para prevenir este delito - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTGNBZW1CYmQzUzZXeEwyc3lySnktc25Ld2VMaVlxSllfRkFMRlAzbFZfOFI2RmI3UV9PRDY3RHlmYjJFX3hVNTdVcXRHZFAyc3IwSEx0dzdLU2xDYWZ5WWtHLXU2TlZkbkQwUUR4cm5BZEF3TERWN2FtZXNBbUM5YndhMkNKdDVJS2pkajlrQkZtVThBaFpRSHlxVXZBTHZnRGZ2S1VSaU5iTzRQMmtUM3lTb256Z3FYeUFJUU91MnJaX09FZkZjbUxjUnN3dkU?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Thu, 17 Dec 2026 19:34:03 GMT",
+      "detected_at": "2026-12-18T16:48:46.384260+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "d1cc81cfadb3c9abdaeb",
+      "title": "Policía Nacional golpea la estructura criminal “La Terraza” en Medellín con la captura de cinco de sus presuntos integrantes - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeTRLQmFDbWpyVW43bUUyZDNNUDdyNWVnNmszZnhOZy1tc2hJVDRjdFdDUWNUVGw0ME8yOWlsbjNjcVZCX2NEeXpSNHQtSGdiZTFCTW9wNEx5MkhPdjdRajU2emplc1lnZkk2clpEQlBCTkRLRlJnbGRJM0ozSUlURXB1V2c5UGVEQnF0N3BpNURZYjk5X0tnMUV3ZWVySk9nNmRkVXRQRENjRnVHU084VHhOUHRPdk1zZG9tTw?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sat, 12 Dec 2026 21:15:00 GMT",
+      "detected_at": "2026-12-18T16:48:46.638225+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "0b4466de428bd9c3920a",
+      "title": "Policía Nacional protege la salud pública con incautación de 44 botellas de licor presuntamente adulterado en Bello - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSF9LWTJZZTdQZDlHUGZUSjR0dDBqMUk2aU9FVVZUSGZWRGE1QWpjZmxQU0dUaTRpOUxITXdidkNWdHVOcnkwSENiNkd2OENwNGh1Y1U4enprZ0RiczVwUHZrY3l5WnZ5c0w3QTJvQXJmWWV1NVRQNW1uekFTeUF3c29jcEtDYXcwU2FqTzNRMjJIaU5MemFvdkN3QkN4ZEtmNlF3WFA3aWpXbHlDVnNzQlh4OUx4Xzkwc0VYTHhn?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 14 Dec 2026 23:44:16 GMT",
+      "detected_at": "2026-12-18T16:48:46.638363+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "f18785bb3412e15316e3",
+      "title": "Policía Nacional fortalece la seguridad en Medellín con la captura de cuatro presuntos integrantes de \"Triana\" - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbWJzQmpPYUt6bXhDQ3MyWkhUV0k2ODY3aWhpa3hWOVcyN05zbFhGUVMxcTRkTWRHSXpSQmZNODdZNkhsU21WMGU5SkRVVWxrenlSMl9HVzR6N3EzVW1MSFlSR2pWZ0RfUkxWQVB0bjJyLTM2c3lGaWZHSThtejJyMTY4cDZJaTZLS2pCQmdibFlxUTJ6OU5MVjB2MFdJcldObTJpcUZUcmg3X19VeHh2cXpyeWdRaTJSdmdQQkxBWC15UQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Tue, 15 Dec 2026 15:41:14 GMT",
+      "detected_at": "2026-12-18T16:48:46.638748+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
