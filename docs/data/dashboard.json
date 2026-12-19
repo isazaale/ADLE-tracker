@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-18T16:49:06.226262+00:00",
-  "last_success": "2026-12-18T16:49:06.226273+00:00",
+  "last_attempt": "2026-12-19T15:56:18.632630+00:00",
+  "last_success": "2026-12-19T15:56:18.632644+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 29
+      "articles": 67
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 24
+      "articles": 14
     }
   ],
   "events": [
@@ -6635,6 +6635,116 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Tue, 15 Dec 2026 15:41:14 GMT",
       "detected_at": "2026-12-18T16:48:46.638748+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "d0100386de5326ed7851",
+      "title": "GAULA Militar captura en flagrancia a dos presuntos integrantes de las Autodefensas Conquistadoras de la Sierra en Valledupar - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTVdIQUtTaE5Sblh5bTFMM3hqTUF1RVM5bGFjcmZSMzhBWEN6RTNHd2pkbi05aWVmWEFZN3hvRmlIbWIwVUtlNEJOWGVnYW9YYzZOcDk2N19LbGdxZ2E3QXFNMGlwSkJtaEtlZXdaOXQ2TzBhZzdXT3I5OVNXR3Eyd0J5S2JEclVOS3lrWmxoUnB4dXZNaF9DYkpQX0JGUEdqcE4tRkNTbUt1Uk8ycTRSbC1BQS1RZ01MODdBQS0wMzM5QkpvZURpZm1xWU4xNm9jSExtQU54RVhhX1dRN3JHZVl2dw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 18 Dec 2026 14:56:33 GMT",
+      "detected_at": "2026-12-19T15:55:58.869776+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "9548f32fd7e9e5c90779",
+      "title": "Ejército Nacional captura a dos presuntos integrantes del ELN en Anorí, Antioquia - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOektiU2lFRWxRWS1UNFIzUHVnMkJiWFRoVnQ0clJYRDlQb2hwbm0yQWdxSHBUTmpLRHlhQUxWdzh5NjNXZmFFT0tTNzNCSmtQbWZHTmctczE0X19faS1zRkdydDUwNW5MaEFnV0FpTzcwWm1BelhkZUd6NnZqdl92ZlhFQmJKWk9HdzRfa2pfeFRKZlgtV2VPWkZfOWxEOW1kLWx4VktTZw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 18 Dec 2026 17:08:37 GMT",
+      "detected_at": "2026-12-19T15:55:58.870010+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "929a65e0de8015c8dc71",
+      "title": "Capturado ‘Chopín’, presunto instructor de drones de la guerrilla - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMFhiaDR4NTRtMXJqVXdpRFJQajR4UjVIMzE5UXpubXY0cFlJbWF5V0lFMHlfYzlKamNFZHdSTzZ3MWJpY0o5YmdzMWpfQ3YycjM5Ym5WdE5aZkppVDFYYnQ2TFVkQTdQNEdxRzhyS0dxY0ZwdTJ4ZE5iemczWWtRMVhrNjJqTUNCUE1iUHBTVQ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Tue, 15 Dec 2026 12:59:30 GMT",
+      "detected_at": "2026-12-19T15:55:58.870937+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "cc1c66526040333b0615",
+      "title": "Ejército Nacional captura a presunto integrante de las disidencias de las Farc y neutraliza dispositivo explosivo en el Meta - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeUs4dU50cFBEdnI4X2FPeFNqNXIzWktaTkRfQV9FaHd4aDNNaGdpYlVEZC1SZk96RlFkdzRmUGY4SERmdDhFVkVWaGV1dUdzakhWZ3NwTnhCeXpSanNHVDJTNF9jUW5jRWlUMThEellKTFdfb0JORENxRjA1dlZPendlaWdtRmlSalM3WWJGU2ZxWXNEVVh1c1h2bkNXal9kZk1GTU8yUzNUd0Nnck1VcDR5UnJKd1NiN1o5UlkwNVBlVjZmX09TLVRSZVF3Wnp6MGtKdFRZVEp4a2tWMDYxdHBn?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Fri, 18 Dec 2026 19:56:12 GMT",
+      "detected_at": "2026-12-19T15:55:58.871134+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "216451344925e2412e4d",
+      "title": "Ejército Nacional y Fiscalía incautan vehículo con material de guerra en Bogotá - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVklZc3NPUDJ1eFBob29LZW95em53VjRmWVpSd3hva2lfb3lfZWdKb3huazdTRHBDbFBWb2ljbHlpQmlpWllXS2hSdDdtNFRuYU0tWHMxYTNRUEVWQVBYNGRPQVFQSjc4M2ZpcUp3bEdTcElrcDJwZ2N3UWp3bXJudzRZbzV2SWJ1R2tnaWRONHJlY1k1ZERKWU1kRDRnYjdiYWUtcUtoUXhJNjg?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Sat, 19 Dec 2026 14:52:18 GMT",
+      "detected_at": "2026-12-19T15:55:58.871233+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6417391dba380537c9cd",
+      "title": "Ejército Nacional incautó material de guerra, tras combates con el Clan del Golfo en zona rural de Tarazá, Antioquia - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRTNOZTlONUtMVkplTXVVS0JiMGdhUXZlRHY4NGJaV3hLMHpELUlvWW5rRUR3amZXamRVU0NCeTZDNFZKZVR3YTN0OFFJLW5wMWpDcDJWR3BDaXZqZmVTbjdxRlExeWtUNG5oVE1US0t2UWg1aXpnYmxYZ1BhbDBmUDV2bTJkdm9jQTFWUzlMSVdSSWl1eE1YcEdNcG00cHdLeTNfb0xLT0RWM3FkYkVWb2VLdWJUNVFCQjAxX1pSVFVWM19uRU0yYnRnOXJKbkRwLVE0cU1sUE5Gdw?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 16 Dec 2026 13:58:12 GMT",
+      "detected_at": "2026-12-19T15:55:58.871516+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "4693f68b64793703a7bb",
+      "title": "Gaula Militar fortalece la prevención contra la extorsión y el secuestro en Puente Aranda - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWENaRHlfc2lBU3lPSDV5a3p1cWM2MDdPR1k2WlliX1NnenZmM3lqSlQ2LTVHWHN2aWhUcnZKZXRDcWM1c1p0eHU0eTU3Q2dqd1EtWE15Nkd3eHItMzBFMXBVMDNwVVVkSVJmTVlLRWJ5NmlqX0NzZVF1b1MwTFNaTzk0VExkVWJ2cC1uYnY0V3F3azg5WFhqLUpPbGVmUDUxTEh0NDZ0RW9HU1l2WWkzZ1MxWQ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 16 Dec 2026 16:09:49 GMT",
+      "detected_at": "2026-12-19T15:55:58.871662+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "8a87d4a0c6719e92fda1",
+      "title": "Se sostiene la ofensiva contra el GAO-r Comisión Gerónimo Galeano en Ataco: Ejército Nacional incauta 28 cilindros hurtados y arsenal de guerra - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOX3F1dUxRcmxHYXEwNVF2SWJqcTRJOUdjMWstMlNvc3dUS3l5eDBMNG1lejExRGJhc0J1Z0RBLWZqdGJCZ1dwbVl0aUVxcFA3eEZpYjE2RlNrQWxBb2s5ZHVMTi1JSGNHTThSQVZrZXJPamNPSkcxYkNCWGV4aTZvNWVWeF8wNGx6a0dQRWE5dWRrNzZPQzF6WFljZmFrMnA5YXVIZ1V1TUx4bUszMFZ5YkhrQ1l3YktaV3gxdUhkbkU5aEpBQW9pT2FqTVk1U2NmQWhHYWRpN25uVXF1eW9mNTZIcVFVdE14d05VQXpjelp0UGd2RVNuV011djhnZ00?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Wed, 16 Dec 2026 15:40:37 GMT",
+      "detected_at": "2026-12-19T15:55:58.872353+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "585b8079ea43e06566fb",
+      "title": "Golpe a las economías ilícitas en el sur del Huila: Ejército Nacional incautó cerca de 2,4 toneladas de presunta cocaína y material de guerra - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZFRsaEdPU3Bnb05JRTRRTk55bXZwT3V4NWoyUmJOTXg2VXdObEJ2OWY0cE1jY19BLW1xdjdlVW91STl1c3N0NGRaTHVOUHJ1eVE3VG1Ec2xBdTl0N2dBUkdZZ1NKR2FvY3ppZ25BdWJFbVJzOGZ0Vi1DS0xqTVJjUG9LdXoxWnpUeENxOFdTemJxTFYyQ28tcHdTajhiLWVUV21uTUdMTjNiSEhwNG1CSUF1ck9TbzRSckRTN1k5UWpublV6ZEp2MkphTFM3YkJ3VUNiR2Eya2taNWJzTlpFSng1LWFPam9yd2lIQThOWHdLQ0VqTDZV?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 14 Dec 2026 21:21:32 GMT",
+      "detected_at": "2026-12-19T15:55:58.872438+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "5efa8220f606bec3ade8",
+      "title": "Ni las cámaras ni las rutas de escape evitaron la captura de alias Camilo, en Neiva - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnNaSHRLUXFLZW94a242N05xSWo0Z0Q5cU1mUVU1YnB2eXFjOXg5T0NDZEFwdGFpWHdBclJ2cEsyMm9HZUpPS2VtZnEyN25xVjNwUWZNMnJpNVZHS0xFMGhKZk5WVHFfdU5LRjdRUWFGOVhQQ3dLZG41aF94Nkt6MVBKb3FGdG51dUdqNHpUWTBtOGdQR1pMbDh2NE9Wc2hBY0JDeFZZZmIzUQ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Tue, 15 Dec 2026 14:21:03 GMT",
+      "detected_at": "2026-12-19T15:55:58.873389+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
