@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-20T16:11:59.180110+00:00",
-  "last_success": "2026-12-20T16:11:59.180123+00:00",
+  "last_attempt": "2026-12-21T20:16:55.463648+00:00",
+  "last_success": "2026-12-21T20:16:55.463660+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 49
+      "articles": 22
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 13
+      "articles": 10
     }
   ],
   "events": [
@@ -6778,6 +6778,17 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Sun, 20 Dec 2026 06:04:58 GMT",
       "detected_at": "2026-12-20T16:11:39.691750+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "fa0329c48352d0b4b8a6",
+      "title": "Fuerza Pública captura a tres presuntos integrantes de redes de apoyo a la estructura residual de Comandos de Frontera en Nariño - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcXZfdGRZTHBJTXdBYkV3aURtY29hNm5KOGhzbjV2aVduWUd3MEZTMlczdy1Ma243Q2RwbTlOdF9FaGhPcnE2TGJnREd3UU1lZGY1QVhKTXBJOGhrM0d5eHF0THJLWDdYNVIwMFE5Y1FNNVd6YnotM29fMVEzTU9rN0dhc3NwMUNjUk54ZG1UbVk0OUp0Y3A4dXVfVVFCeElKVlpJSDZya3ROR1hlTEhDb0lPTWF5UlVyYk1xSzN5Yy0zaEZBRUNrMkdhbzBnZDVpcVFkOUVPcHdoZkxvR0xXQzZQVVAyS2p5MTJBeA?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 21 Dec 2026 20:11:49 GMT",
+      "detected_at": "2026-12-21T20:16:35.738496+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
