@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-21T20:16:55.463648+00:00",
-  "last_success": "2026-12-21T20:16:55.463660+00:00",
+  "last_attempt": "2026-12-22T17:59:54.599069+00:00",
+  "last_success": "2026-12-22T17:59:54.599082+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 22
+      "articles": 12
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 10
+      "articles": 26
     }
   ],
   "events": [
@@ -6789,6 +6789,219 @@
       "source": "Noticias oficiales — Fuerzas Militares",
       "published_raw": "Mon, 21 Dec 2026 20:11:49 GMT",
       "detected_at": "2026-12-21T20:16:35.738496+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "cc3f18c5a02ece597543",
+      "title": "Controles policiales en Armenia permiten capturar a un hombre e incautar un arma de fuego",
+      "url": "https://www.policia.gov.co/noticia/controles-policiales-en-armenia-permiten-capturar-un-hombre-e-incautar-un-arma-fuego",
+      "source": "Policía Nacional",
+      "published_raw": "Tue, 22 Dec 2026 12:35:47 +0000",
+      "detected_at": "2026-12-22T17:59:35.226548+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "1bbb684f7a507700e2b9",
+      "title": "Fuerza Pública captura a tres presuntos integrantes de redes de apoyo a la estructura residual de Comandos de Frontera en Nariño - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONHYtTk1TaUZGaDBLUnM3dzgxeTdvVjdFV2RSZEl0YlU4MzdLbTl3bV9maW5FZ3ZkQUJ6am9hc3E1T2lfMDZtejA2SDJLNGRUV3VZRHU0cFRrQ2MwSXVKcGMyNmNFd2VKTjI2dEJDLTU2RkFyTU5SYVZ5REtGNzljOUV1Y0c2U3VqMWtmZG1wSTJNT25WZFFkUTA4S000WHdlUXdBZ1VXREw0ZkRMbUsxTmRFZjhSV0pYSkgwTkZ6aElyZ3Axd0lOdWtFeWt2em5PeUlvV2t3OFdWdXIwUFA4OVNXN052NUU?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 21 Dec 2026 20:16:49 GMT",
+      "detected_at": "2026-12-22T17:59:34.957879+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "ab9c3857bc99d2337175",
+      "title": "Fuerza Pública captura a tres presuntos integrantes de redes de apoyo de Comandos de Frontera en Nariño - Comando General de las Fuerzas Militares de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTzRITEdmcTVxYUVBNnpIWUI0TUVMSmhybGFhVDFXdHZaOFBsNTFSM2ZJdDJ3WWNhVWFMLWZjU0lDUV9HR3pMTjU4YmVicUF4S3hDRDdYVUZpSlFDQ3hyQ21PbWxsWUVXcWJPRkkwNWwzZGNWUkhranh4bUdhODJiMF9NSGxHbkhmV3VkYUdjRFYtUC1EYlNqcjE1VUJxZ2ltTVF0bUFyX1hEenFUUlctX2lGeFE1akFPRmRYbHBReXBkMjdJ?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Mon, 21 Dec 2026 20:43:11 GMT",
+      "detected_at": "2026-12-22T17:59:34.957956+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "b46e6476fa358c3fde17",
+      "title": "Policía Nacional golpea la piratería terrestre en el Cesar con cinco capturas de presuntos integrantes de \"Los Nórticos\" - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVko3SU5NQzBKNlhZQktEdTgyNHF1aUNoMDFpMDdlWDdMNUo2WWVfVEZ6S0IxOXJ6ZGJTcGNUcUM3d2VYMzVvQTZDWW9FcUltTmFfYWtwRVJlMjdCY1lIM0VpYWVWVWU2dFZHWEZSb1VEbHI3Vk9aT1l2QXVMbmdFSVBTQmhyTFdfampnQXg0Mzd1ZGZrMzBoZWF2OV9xREhad2pLWWltSnB6WXgxWnJ4VE5rdWhqbUk?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 18 Dec 2026 20:51:04 GMT",
+      "detected_at": "2026-12-22T17:59:35.214104+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "27a558125d4234530e38",
+      "title": "Policía Nacional golpea estructura criminal \"La Iguaná\" con tres capturas por secuestro extorsivo en Medellín - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2JRU2xWdXNBOC1fVnVrcmtYcEZzbUtUclBsOElCYjhWaDZNUi1QQ0hHT3VsMWhEeWNucWh2LVJTQjFIcWZoWGtTb1N3VFl2S2JyU05hMXBpeHAzNW9mbm52UHMyc0YwdWRhZ09tQ2ZEOE1Talo4dV9OVnI3N2x3TGlEem13WnlRUnhpMnlYS2xTdVdoaVlvWEYyTHhpdW1FcmRfdUx1UWpOMm5TUGRjVTA2S2JfaHdQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Wed, 16 Dec 2026 13:53:10 GMT",
+      "detected_at": "2026-12-22T17:59:35.214203+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "f9f0586c5b10c7b5be72",
+      "title": "Contundente ofensiva de la Policía Nacional en Huila deja 131 capturados y afecta estructuras criminales - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWmd1eEhNaVVKN3FrYWYtWnJLY2ZqY2VPdTFtcVYxUUlyU0hyQ2lMRHVyeXV5QXh5bW5NWXVtSGhRSEF6MldBLVpyM0FIcHl2WUd6bkdPLWRpVGZId2REb1Q0ZmpPamRUX05Md0dVQzBKYy1TWE9TcV9nMXhCUVRCYk9Jb2cwdGJUUEtMWG5INGF5OTQtSHd4blFhVTYybEQxMXM5NnNXWUZDMDFHV2xLNXA0Q2xTcllvTHZqcg?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 17 Dec 2026 21:23:09 GMT",
+      "detected_at": "2026-12-22T17:59:35.214310+00:00",
+      "suggested_metrics": [
+        {
+          "metric": "capturas",
+          "quantity": 131
+        }
+      ],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "23d23753ab06ad0470fa",
+      "title": "Policía Nacional golpea las finanzas del grupo delincuencial \"Los Zombis\" con ocho capturas en Apartadó - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSHdoc2RPZEkwZFM1dW5maFVYUFhOM0pYVlIxT1JxOG4ydHhXUHFzWXNtdjFtcGpFS0xqcTF2ZEg0blB2UlE4dDFvX2JZOG1sb2YzRkdoeVNtM3hoeV8taW1HS3dQY2NkRXl6akRVa3Mzd3VJU1Q3dlR1LUpzdWJYWmZwNFRnallfYjZaSzNMWUw1NWF3ZnBEeHpRZVc1UFgzMXk2OEN2eEtZRzV5WS0tYmVNdjQtb0xZa2VyZ2M3akFyQQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 17 Dec 2026 20:23:30 GMT",
+      "detected_at": "2026-12-22T17:59:35.214395+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "6022cafd1315d4ba0bb6",
+      "title": "Policía Nacional protege al gremio de bicitaxistas en Soacha con dos capturas por extorsión - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlY2TkFRZENPZ1BqM09mSVFqd25nQWE2bXEtWUFOcUl1VGFHUmRrTDk1SC1yODVmT29xMGwxdHNsY2VBU3hXR2ZrYlE1T3VScGt3d0FWMzFhdDJ1YV9CMG8xeXRoOGV2WnNGdkNkYl82cmtFdjJhSE8tVVd3M3k1emgyQW5MTmFqdE9LdmR1dWNmY0QxeDlvSHVfT01abFF4VEdQLTAxczR4RjBUd2ZseE9IS0RYa0ZiLWhHM2w4czg?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Wed, 16 Dec 2026 23:55:11 GMT",
+      "detected_at": "2026-12-22T17:59:35.214474+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "0cb398d697cb01fea365",
+      "title": "Policía Nacional avanza en el esclarecimiento de un homicidio en Calarcá con dos capturas por orden judicial - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM2FXV2ZJaXBUSzB5V3VZem1mUDlZelVjSWhmdFgtczVjSnVsTmtUeE82VjdxTnR4WkZDcmItaTVsR1otRkZiQV8yd3BsVlllY0JNT3VWZGNSQTg5Rjk4aE0tNVRNMXZITy1YbVhxM2VqNUZ2VHV5SG1JWFhxaWE0ZUlXdy15WUR2RTBpQzJYbGdDeVFnbng5RjhvVENXb3pjUHRrUnJERXlrTjFhaGFxVnVvdUhBMXRYUk05ZVVOQQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 17 Dec 2026 13:50:46 GMT",
+      "detected_at": "2026-12-22T17:59:35.214553+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "1beca35f11512c2004fb",
+      "title": "Policía Nacional golpea las redes de extorsión en Quibdó: ocho capturados y un adolescente aprehendido - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa3l5MkdJd21jbHpobXZtai1FVkhCcDRRUG94c2M5djktNGdBVkFtaWFYRHVPRzhYMFJEVjZLVlRaR2ZmTXIySHI0ZlZJR1ZuRFFseGdVbnRUdlBtdTU5bTRpa19Sa2o1WVlQMnlWLUc2WlBhT1dYeWdLUGVGaVdSU1R2aEtWUlBDdnFWYVQ1UEFHdzZOMWhqdy1zRU85dGZudFNKTmxtVXNXTkRBMWVRM2JydkpfVUk5aFFF?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 18 Dec 2026 22:54:12 GMT",
+      "detected_at": "2026-12-22T17:59:35.214626+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "771cabe70b12aa33426c",
+      "title": "Policía Nacional golpea al Clan del Golfo en Aguachica con cinco capturas y la incautación de armamento - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOemhmckxVZDk1bldmdUxNa1dXbWxVRUxvLUpyZlBSN2J4ZEstNDVWa19Wc0Y4cDFPUGo4OF9hbTFzczNrTENYRGNBaThxcEp5R3BtX3BtcWRtdXZESVVhR1RtMmRHaWRLdmNiTlVrR1NYM3FDWjhCTmJyamR0RGdGQTRuVWdvUkw4SGJ5NEh0eFZwTklZRUhyQ1dwUm1TV2xqMnpldldfUjVIb0w4TVBkYXB0OWg1MGNHWlRWNg?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 18 Dec 2026 14:39:56 GMT",
+      "detected_at": "2026-12-22T17:59:35.214697+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "093528533d2f1d9c386e",
+      "title": "Buenaventura avanza en seguridad: 50 homicidios menos y 21 capturas contra estructuras criminales - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYllFb2VQbXhjZmVTYWg2S09lcmhkZHJPakVtVjJZdmxwelZkZ3lCcFVFc3g4OWZUN0xzSDBJdExQX1BqdkRzemhtTVcydS1IRUJjbXpvUUhNQWxLaVU0d0dNVjh0czVFS051N0l0LWFYTWZ1SE5zUktJN3JRdGIwMzhlTUpCRWwxSlI2c3J1Ui1qV3ZUc3h5SVhkeHo5WEdvZDZkdFNsM1gzWkZBNVBpZFNuMXBhSU0tSXc?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 21 Dec 2026 16:29:16 GMT",
+      "detected_at": "2026-12-22T17:59:35.214752+00:00",
+      "suggested_metrics": [
+        {
+          "metric": "capturas",
+          "quantity": 21
+        }
+      ],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "a01746437b22c1c47d0f",
+      "title": "Policía Nacional golpea el microtráfico en Santa Rosa de Cabal con dos capturas y la incautación de un arma de fuego - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaktjVjRGSjEwQ1ZmMldYNnh0WVJGVXNmUTFudExWNXU3bGZORzc4Tm4tUV9JNWJzTFZLcDREMG50VzRWeUtwRl9Jd0pDUmdnMUp5SXBOdE0zWVlEdlVzRWNWRmZWTUx6Sy1Qc2Zkc2FPVFQ0VWR6cXJMVVluVktmX0liZVMzc01BLXowNzBtWDhRYTRTZ3ptbUhoVlRfXzgtZ1F0azA1VmVmZEx6NnpzWDJrV25IZFpCTkNFN3BXZm4?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 17 Dec 2026 13:41:48 GMT",
+      "detected_at": "2026-12-22T17:59:35.214830+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "ba8234e5f442163040c5",
+      "title": "Policía Nacional entrega resultados que contribuyen a una Navidad más segura en Neiva: 11 capturados y seis motocicletas recuperadas - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQW1NNUtjZG5COGtWbFFHcHczSHVtcHlqSXlGNFhKTXl2SWFDNkVkbkMzeG5MbjNsWVR3QXo1OUl4Q3EzWmhDLUZNYmw0YXRFZE9wU2J5aDdMTmlnS2M5WkJpSnVMYU1uREFQR0lZS05ZTUlwY0tsQ0J5dHRIWlhLVGcxdFE1YzFDdjlsaHRYQ3VPeVl0NkFRT1FwYlNBUWJxMnd0ZDI1VGJSTUI4MkE0Vkk3anE1LWtYV2htcEZB?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sun, 20 Dec 2026 21:46:53 GMT",
+      "detected_at": "2026-12-22T17:59:35.214891+00:00",
+      "suggested_metrics": [
+        {
+          "metric": "capturas",
+          "quantity": 11
+        }
+      ],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "f036e0557209114ad5f4",
+      "title": "Policía Nacional evitó que $10 millones producto de una extorsión llegaran a manos de delincuentes en Los Patios - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjFiMVI5OHVrOWpmOWZmbzdzS21udWdjMWNWU194alNaY2oyTnFvZGxlcXNZMkxfSnBudzI0dklGMi10dVZkSHp1WHdSdWhJM3VLQTlCNzBxMFhEMTBvUjFjVkgxNEktVHBTUzZiYUJ0ZDdDS0E5MzZTQ2pZQUJrb3Q2eWdKRGhtQVI4dGpLd1RfLVUxTWFNTUtHel9tVlFwVHJYVzZ4djdiMjJVWHJWM04ydno3ODZSQ1REV1dmVG5SQQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 21 Dec 2026 14:41:01 GMT",
+      "detected_at": "2026-12-22T17:59:35.215043+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "96a067fe0ce382795e1b",
+      "title": "Policía Nacional golpea la extorsión en El Copey con la captura de dos presuntos integrantes del Clan del Golfo - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmhhUG53SEdsWGstbHpiQTJJNUsyMzhiS2JqM3dTVGxsT1Y5OHRkUHEtVFIySHc1eXNoUU5sUXQtd0x5N2JGV3hWY3NJcDhmU3lLbGlERkYzam9wMlFiQ0lJaS0xWGpqaXZPcGg5bzIwY2VFVC1jbE5NWXU2QTNtTXN3ZFZRZ1ZoUDhZRzZoMUhOWl9KUUQ1UmhMUTdodUVJN3oyRnRFczZIdHhzNHRXMFVlbHI1cU93bXQxQktqMHlqQQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Fri, 18 Dec 2026 15:47:51 GMT",
+      "detected_at": "2026-12-22T17:59:35.215116+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "52d0ebebfa26f6fb7fdc",
+      "title": "Reacción inmediata de la Policía Nacional permite capturar a presunto agresor y brindar protección a una mujer en Manizales - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZzE3UG10eWdLNWtnMEhta1BlUGRTd2k0Q2dDUlZDbDlMZ294eDVBTDBRdTQ0YUp3S3BzeEZfeUJUV0hfZVVLOWJNS1E0c3lkeGFHWFA1X0QzbVJhN3lVcEkwd0dET2RxWjI0c0ZsRGlEdmNMSndHVnNpak5rUENPOGNGNFhSZHlpdXFxU3BBWTROQ2FrMnotRmlyVXdBMGMxbDExUkpZYW1NbUhXN2xrQW5tSTFYRzRISDlDZHhUc1Y?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 21 Dec 2026 20:16:51 GMT",
+      "detected_at": "2026-12-22T17:59:35.215344+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "b421980099dfacc8b487",
+      "title": "Policía Nacional avanza en el esclarecimiento de un homicidio en Quibdó con la captura de alias \"Franklin\" - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMGpsMEsySVpZZDRXM0RTTU51VDdJTEQ2YnVIM3BFOXE3S3gxWEJGZHVPSG9hNmwwaVBHMTl4c3Z2bi03c0lGU2dHNU1pTXRYbVRKdGktWlBSNldMRjluM01POXA3T21UQWNXUi1rUTZOTkY0ZkZrV25fYXJMaTNWcWVGZk9pdkROTVZJdXVJMGl3QUc4UDdKMVI4OWlMelBxVDd2VEJkQjV4cHYzTktNMFRJOV80anFycVE?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Thu, 17 Dec 2026 21:13:20 GMT",
+      "detected_at": "2026-12-22T17:59:35.215538+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
