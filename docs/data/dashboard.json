@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-23T17:55:34.813087+00:00",
-  "last_success": "2026-12-23T17:55:34.813102+00:00",
+  "last_attempt": "2026-12-24T17:48:03.805496+00:00",
+  "last_success": "2026-12-24T17:48:03.805508+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 14
+      "articles": 11
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 26
+      "articles": 25
     }
   ],
   "events": [
@@ -7068,6 +7068,44 @@
       "source": "Noticias oficiales — Fuerzas Militares",
       "published_raw": "Tue, 22 Dec 2026 22:43:14 GMT",
       "detected_at": "2026-12-23T17:55:14.989857+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "49f7ba9fc192a9796774",
+      "title": "Tres capturas y nuevas armas fuera de circulación fortalecen la seguridad de residentes y turistas en Cartagena - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHFNWFhkd29DQklVOGJ1MjEtN2dHS1FtQVc5SWZVbnRzbXpLaGlLU2daUWVtOEp5c2VsR21Fd1lUQmkyN3VIUk9qSWF6VWdRWE81M2tGMmJnd01Pa0lHbGFsRTQ4NnRMR2Y2UVZrbGNQUDRuRGU3TGFlX1pZZjRLRjJ4X1NOSmhVbW1xdFJaZ1gzNG1kc1dOc1lFQVZLekh1STFXQTN0RUtVZTBNNFB2d0FlelhraDRTVnJQWTdZN0M?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 21 Dec 2026 23:29:45 GMT",
+      "detected_at": "2026-12-24T17:47:44.173585+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "1f01f9a411a190e139ea",
+      "title": "Policía Nacional fortalece la seguridad en Barranquilla con 47 capturas y un contundente golpe a cuatro estructuras criminales - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVFhqV3JDcGxCS2FzQng2eC1lbnMwVm1ZVFVCYkJCTWpVOTF0X2p6NTcxeXU1YTNaSjBwRy1tRVdzRmdxbUFmNlZjSGtRZFVNaXJ3SVZ2Wl9uMnlxT2tBZDloMVVrLWlkcnFiYTBhekFUcFBtWm9EOWx4ckU3eDRkSzZ1alRWZUNZdnNva2g0MEVkVzNoc3I4YjFWUkhaS0R3ajJqOTFaNlk5V0VEVDBSQWNnRGJDSXVJNTZvSzNLRGVIQQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Tue, 22 Dec 2026 14:06:30 GMT",
+      "detected_at": "2026-12-24T17:47:44.173811+00:00",
+      "suggested_metrics": [
+        {
+          "metric": "capturas",
+          "quantity": 47
+        }
+      ],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "3f0005dd668e898ac1c4",
+      "title": "Policía Nacional avanza en el esclarecimiento de un homicidio en Riosucio con dos capturas - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGswNENBTV92c3ZhbjNScURORlROU0MwYm9XZE8yall5N3VNU2ZnQUdWVTlKTjRseGNrbWxzV2J1UlRCQUI3bjBlT0tuWnZkWU1TRGI2bjdDNFhKOEJNNWl6TzJLTV9tZGlMREhiNmtvNFJ6SFlGTEgweGtDMnE3LVY3MVgzT2tHOXdQbFZXYlZ0VU9TVnh1VlhwanJEN1d2YlY5cUFrLW9OYTVnNGFodUdPR3ZqVmJsWHZB?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sun, 20 Dec 2026 22:16:28 GMT",
+      "detected_at": "2026-12-24T17:47:44.174191+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
