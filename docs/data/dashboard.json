@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-24T17:48:03.805496+00:00",
-  "last_success": "2026-12-24T17:48:03.805508+00:00",
+  "last_attempt": "2026-12-25T17:49:26.463206+00:00",
+  "last_success": "2026-12-25T17:49:26.463221+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 11
+      "articles": 4
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 25
+      "articles": 20
     }
   ],
   "events": [
@@ -7106,6 +7106,17 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Sun, 20 Dec 2026 22:16:28 GMT",
       "detected_at": "2026-12-24T17:47:44.174191+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "bbe1627fe0dfeb5a2f61",
+      "title": "Ejército Nacional golpea las finanzas de las disidencias en Cauca: incautadas más de 3,3 toneladas de marihuana avaluadas en $6.700 millones - Ejército Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNW5zb21mb0ZVVEhRblJDZVVCcXpBdmw0blZQOXVpRklqenVES1paOGN3NjZoVEFYVjFmWWZuRlY4akt6S3hZRlNGTFN5MmNHWVVaZzFTUnFNVG9Cdm9yUWxwX3dCWTl5c3VoUkZuQVduYk1VU210dzl4S2lEdC1PSTh3XzVia2NVRl9SRnp3ZG5kY1VYdDJWV3kwSTBOYmVoVnFxTzkxUFBJVmUxVTlnSDl1aVBTaTJNeG0yTlFLMmJ1NWFXX2NOMUZ0SllKdjI5bWJlUmRYNGpfeWEyUXFhWmpuY0VYSlRqTnlEckRWcHhENGc?oc=5",
+      "source": "Noticias oficiales — Fuerzas Militares",
+      "published_raw": "Tue, 22 Dec 2026 22:43:14 GMT",
+      "detected_at": "2026-12-25T17:49:06.685419+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
