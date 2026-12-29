@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-28T21:33:05.086189+00:00",
-  "last_success": "2026-12-28T21:33:05.086202+00:00",
+  "last_attempt": "2026-12-29T18:54:29.919203+00:00",
+  "last_success": "2026-12-29T18:54:29.919218+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -33,7 +33,7 @@
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 7
+      "articles": 25
     }
   ],
   "events": [
@@ -7117,6 +7117,83 @@
       "source": "Noticias oficiales — Fuerzas Militares",
       "published_raw": "Tue, 22 Dec 2026 22:43:14 GMT",
       "detected_at": "2026-12-25T17:49:06.685419+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "f315895e531609462227",
+      "title": "Policía Nacional golpea las finanzas del narcotráfico con cuatro capturas de presuntos integrantes de \"Los Caucanitos\" en Cauca",
+      "url": "https://www.policia.gov.co/noticia/policia-nacional-golpea-las-finanzas-del-narcotrafico-con-cuatro-capturas-presuntos",
+      "source": "Policía Nacional",
+      "published_raw": "Mon, 28 Dec 2026 21:54:29 +0000",
+      "detected_at": "2026-12-29T18:54:10.644494+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "46c08e62913747a7a98b",
+      "title": "Rápida reacción de la Policía Nacional permitió recuperar dinero hurtado y capturar a dos hombres en Palmira",
+      "url": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permitio-recuperar-dinero-hurtado-capturar-dos-hombres-en",
+      "source": "Policía Nacional",
+      "published_raw": "Mon, 28 Dec 2026 21:46:17 +0000",
+      "detected_at": "2026-12-29T18:54:10.644562+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "62dcf0000ce786af2188",
+      "title": "Policía Nacional golpea las finanzas del narcotráfico con cuatro capturas de presuntos integrantes de \"Los Caucanitos\" en Cauca - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFZtMHZDSG9uZm5Tb0JDYUVjcW9kanpjelRGbmNuN3JvZjh3cGJNNEZodUpCUktwT3ZQTGVKNDVtTnF6ak5HbnBRX0FPZ0ZRZXMycHp5Y1EzbjRsWE5GdmRiQnE0bTNsOHB5MURmTThFV3FwMjltOWVLUHhtb0RWZUw1cjRERnFLR0xlTy15bVp0T3dnbklCbUdEenh3Ql9aWmpGcFlTdWdFU1dONnB5LXM0Um45d29CNkE?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 28 Dec 2026 21:53:44 GMT",
+      "detected_at": "2026-12-29T18:54:10.393318+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "506507cce16fa63f2353",
+      "title": "Rápida reacción de la Policía Nacional permitió recuperar dinero hurtado y capturar a dos hombres en Palmira - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWndyUXVnbUVCMmZDY3pLRVlXcDI5SGM4Mmg1cS1XUkk3Tl9JRnVHWnFtU0pWTTAzVGNUREN2ODVPMEFjNGZqUjRXbDlZVER5ZkItTm5MQVRGcFlRbm9VTUs0QlhwWHFCZUJmQ3N3UkJ5TkhnVllJRzRYczZMbkJpT1FrUFFUeEdXdXZvY1NQRUtpOG5IYjJzMV9wNXd4SGxvSG1nZVNOZUEzMkRLVXJSZFlfMnZFWGZscnJkR0tsNm1Qc0U?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sat, 26 Dec 2026 21:45:46 GMT",
+      "detected_at": "2026-12-29T18:54:10.393547+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "04616c7c78a966a6a37b",
+      "title": "Hallazgo e incautación de estupefacientes en modalidad de encomienda - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0ttb0NBNmE1MEZtcFQ0eGJTZTlCemlfc3hvYnZIU2NzelFUeUhJV0JON3ZWT2wtc3poV1NiY2hwS2o4TGhWTmNLQ1FZRk5CU2JEU3FhTW02ZHVWdU00d0VKSTJNa2FQTEdSTGJraGRORTAtRXo5bWhncE9Yd3lGM0RGMlRISUYxNE8zMG5RME1jaVpJZTVlTlZlMTJVUQ?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Tue, 22 Dec 2026 21:57:42 GMT",
+      "detected_at": "2026-12-29T18:54:10.393829+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "53be00352575c3220f96",
+      "title": "Policía Nacional incauta 20 kilogramos de pólvora en Montería para prevenir accidentes durante la Navidad - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2duSTlLdlNOa0FmYS1Fc0FsSHljU3BPSjBuc2FlbC1fWXUteVpibzl4NFhrM25OZGtOMndhcjg0U2ZmUmRlTWsxRmtXaGtLU085NkU2S3g0bHpfcnAwSFRBQndNeE1pRHlTeHhwNjR5RnlKMFI2OHlBcF9sbTY1SnhiTVlnUUlhOUFvSjV4SmNBTjNQTm9CTjNuUkZCVmhRQ1V5NEd2TkJZTkJ3by1WeEV1cDl0cjVodEsxQUdUeHZRUk5s?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Wed, 23 Dec 2026 15:10:31 GMT",
+      "detected_at": "2026-12-29T18:54:10.394162+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "07402fd4af418defc2c1",
+      "title": "Gracias a la oportuna denuncia ciudadana, la Policía Nacional frustró un hurto y capturó a un hombre armado en Soledad - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ1JZWkpkNGgzc2M0RUdfazZYUGtwTk9zck05ZGNYdTlyWnVGUnBPS3VUX0N6Zms1dmc1RlB0am4yTTg5enNJTDlEeVdHclZlUGFIekYxSTVWUUtHNjJ4MC1ZVjJ0VlNmVGZvY21BQk1BUUdFYXBsdENMS2oxUXYzYWdRMkRUZ1BFT0JDcWhoY0tWS0pJUGR1WHp6LXFaZkZVb08tdWdQTWJ1NFUweTJvX0pOcm5pQUlkQWh0aWlOYw?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Mon, 28 Dec 2026 12:37:04 GMT",
+      "detected_at": "2026-12-29T18:54:10.394926+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
