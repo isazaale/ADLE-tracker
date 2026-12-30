@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2026-12-29T18:54:29.919203+00:00",
-  "last_success": "2026-12-29T18:54:29.919218+00:00",
+  "last_attempt": "2026-12-30T23:10:49.573167+00:00",
+  "last_success": "2026-12-30T23:10:49.573180+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -27,13 +27,13 @@
       "name": "Noticias oficiales — Fuerzas Militares",
       "url": "https://news.google.com/rss/search?q=site%3Aejercito.mil.co%20OR%20site%3Acgfm.mil.co%20capturados%20OR%20muertos%20OR%20abatidos%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 2
+      "articles": 1
     },
     {
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 25
+      "articles": 22
     }
   ],
   "events": [
@@ -7194,6 +7194,28 @@
       "source": "Noticias oficiales — Policía",
       "published_raw": "Mon, 28 Dec 2026 12:37:04 GMT",
       "detected_at": "2026-12-29T18:54:10.394926+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "fc7c7fa0f3f6e045fd03",
+      "title": "en plena nochebuena, capturamos a un hombre con un revólver y más de 3.900 dosis de cocaína en el suroccidente de barranquilla - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR3hvMzgyRXI1cW1zU0dac3YzbTh3elhWTWk0LWRrUFN0TVdVd29fZjJxSnRoTk1KckNfQzh5RWU3Wkg0WlVLVkljakkxTV8xaEhCSlNab2g4OElNX1VWT3lyVkNEREJfRmVQc1lJOTgxUTFJSl9mdUxsY3gtS1dIMHhpa0FRZF9vX0tWeFRqdmowdVFnbmlMMEFiM3pGall0OUtGclZ5UVZJZ204TFFYSVdueVVFQ2ct?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sat, 26 Dec 2026 20:29:32 GMT",
+      "detected_at": "2026-12-30T23:10:29.934597+00:00",
+      "suggested_metrics": [],
+      "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
+      "status": "pending"
+    },
+    {
+      "id": "cc241be7135c25efc8de",
+      "title": "Policía capturó a un hombre por el presunto homicidio de su padrastro - Policía Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNXVYY2IyQkNPbExyZmhFVVhaOGVFREN1cm1EOUtPQmQzUEowd1RWLUdvTzRQdUsxSkFxcXdVaHdpSkIzbllGMDV3TFJTMzU2RG9yT1pWZkc0dnZHZkJsVVUwNmhOY2s3dW5kVUxVRF9OcldZSmtVd1RULW53T2ZQLUFXVGhoQW80dFlKZk1vRGJQcXU1Uk5XWkFGVVY?oc=5",
+      "source": "Noticias oficiales — Policía",
+      "published_raw": "Sat, 26 Dec 2026 15:52:53 GMT",
+      "detected_at": "2026-12-30T23:10:29.934635+00:00",
       "suggested_metrics": [],
       "review_reason": "Requiere fecha del hecho, alcance y revisión de duplicados",
       "status": "pending"
