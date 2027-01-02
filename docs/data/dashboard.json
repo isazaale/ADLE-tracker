@@ -1,7 +1,7 @@
 {
   "period_start": "2026-08-07",
-  "last_attempt": "2027-01-01T18:53:57.904059+00:00",
-  "last_success": "2027-01-01T18:53:57.904074+00:00",
+  "last_attempt": "2027-01-02T17:26:36.180401+00:00",
+  "last_success": "2027-01-02T17:26:36.180415+00:00",
   "collection_status": "partial",
   "sources": [
     {
@@ -33,7 +33,7 @@
       "name": "Noticias oficiales — Policía",
       "url": "https://news.google.com/rss/search?q=site%3Apolicia.gov.co%20capturados%20OR%20capturas%20OR%20extraditados%20when%3A7d&hl=es-419&gl=CO&ceid=CO:es-419",
       "status": "ok",
-      "articles": 16
+      "articles": 15
     }
   ],
   "events": [
